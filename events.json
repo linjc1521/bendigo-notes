@@ -1,23 +1,438 @@
 [
-{"date": "2026-12-06", "cat": "meals", "zh": "Axedale 节日午餐", "en": "Axedale festive lunch", "where": {"zh": "中午12:30 · Axedale Community Garden，80 McIvor Highway", "en": "12.30pm · Axedale Community Garden, 80 McIvor Highway"}, "issue": "001"},
-{"date": "2026-12-06", "cat": "events", "zh": "Maiden Gully 圣诞颂歌", "en": "Maiden Gully Christmas carols", "where": {"zh": "17:00–19:30", "en": "5–7.30pm"}, "issue": "001", "icon": "music"},
-{"date": "2026-12-07", "cat": "meals", "zh": "IMPACT 圣诞午餐", "en": "IMPACT Christmas lunch", "where": {"zh": "上午11点开门，12点开餐 · 65–71 Mundy Street", "en": "From 11am, lunch at noon · 65–71 Mundy Street"}, "issue": "001"},
-{"date": "2026-12-10", "cat": "news", "zh": "Love Your Local 圣诞快闪：Kangaroo Flat", "en": "Love Your Local pop-up: Kangaroo Flat", "where": {"zh": "留好小票参加抽奖", "en": "Keep your receipt to enter"}, "issue": "001", "icon": "gift"},
-{"date": "2026-12-11", "cat": "events", "zh": "Kangaroo Flat 社区颂歌会", "en": "Kangaroo Flat community carols", "where": {"zh": "傍晚6:30 · Church 与 Camp 街口", "en": "6.30pm · Corner of Church and Camp Streets"}, "issue": "001"},
-{"date": "2026-12-11", "cat": "news", "zh": "Love Your Local 圣诞快闪：White Hills", "en": "Love Your Local pop-up: White Hills", "where": {"zh": "留好小票参加抽奖", "en": "Keep your receipt to enter"}, "issue": "001", "icon": "gift"},
-{"date": "2026-12-12", "cat": "events", "zh": "月光市集", "en": "Moonlight Market", "where": {"zh": "15:00–20:00 · Sidney Myer Place", "en": "3–8pm · Sidney Myer Place"}, "issue": "001", "icon": "market"},
-{"date": "2026-12-12", "cat": "events", "zh": "Bendigo 交响乐团《弥赛亚》", "en": "Bendigo Symphony Orchestra: Messiah", "where": {"zh": "Sacred Heart Cathedral · 时间与票务请查官网", "en": "Sacred Heart Cathedral · check time and tickets"}, "issue": "001"},
-{"date": "2026-12-12", "cat": "events", "zh": "《麦克白》（Mildly Monstrous 剧团）", "en": "Macbeth by Mildly Monstrous", "where": {"zh": "The Engine Room · 场次请查官网", "en": "The Engine Room · check sessions"}, "issue": "001", "end": "2026-12-20", "icon": "mask"},
-{"date": "2026-12-13", "cat": "events", "zh": "Marong、Axedale、Eaglehawk 三地颂歌会", "en": "Carols in Marong, Axedale and Eaglehawk", "where": {"zh": "17:00 · 17:30 · 18:00", "en": "5pm · 5.30pm · 6pm"}, "issue": "001"},
-{"date": "2026-12-14", "cat": "meals", "zh": "邻里中心圣诞午餐", "en": "Neighbourhood Hub lunch", "where": {"zh": "上午11:30 · 155 Crook Street, Strathdale", "en": "11.30am · 155 Crook Street, Strathdale"}, "issue": "001"},
-{"date": "2026-12-15", "cat": "meals", "zh": "Eaglehawk 自助午餐", "en": "Eaglehawk buffet lunch", "where": {"zh": "11:00–13:30 · Uniting Church", "en": "11am–1.30pm · Uniting Church"}, "issue": "001"},
-{"date": "2026-12-15", "cat": "meals", "zh": "The Village 圣诞午餐", "en": "The Village Christmas lunch", "where": {"zh": "中午12:30 · 36 Russell Street, Quarry Hill", "en": "12.30pm · 36 Russell Street, Quarry Hill"}, "issue": "001"},
-{"date": "2026-12-17", "cat": "news", "zh": "Love Your Local 圣诞快闪：View Street", "en": "Love Your Local pop-up: View Street", "where": {"zh": "留好小票参加抽奖", "en": "Keep your receipt to enter"}, "issue": "001", "icon": "gift"},
-{"date": "2026-12-18", "cat": "meals", "zh": "Marong 社区圣诞晚餐", "en": "Marong community dinner", "where": {"zh": "傍晚5:30 · Marong Community Hall，39 High Street", "en": "5.30pm · Marong Community Hall, 39 High Street"}, "issue": "001"},
-{"date": "2026-12-18", "cat": "news", "zh": "Love Your Local 圣诞快闪：Bath Lane", "en": "Love Your Local pop-up: Bath Lane", "where": {"zh": "留好小票参加抽奖", "en": "Keep your receipt to enter"}, "issue": "001", "icon": "gift"},
-{"date": "2026-12-18", "cat": "news", "zh": "Elmore 壁画征集截止", "en": "Elmore mural applications close", "where": {"zh": "限 Elmore 或附近、持公共责任保险的艺术家", "en": "Artists in or near Elmore with public liability insurance"}, "issue": "001", "icon": "brush"},
-{"date": "2026-12-19", "cat": "news", "zh": "Love Your Local 圣诞快闪：Hargreaves Street Mall", "en": "Love Your Local pop-up: Hargreaves Street Mall", "where": {"zh": "留好小票参加抽奖", "en": "Keep your receipt to enter"}, "issue": "001", "icon": "gift"},
-{"date": "2026-12-20", "cat": "events", "zh": "烛光颂歌会（Bendigo 扶轮社）", "en": "Carols by Candlelight (Rotary Club of Bendigo)", "where": {"zh": "18:00–21:00 · Rosalind Park", "en": "6–9pm · Rosalind Park"}, "issue": "001"},
-{"date": "2026-12-20", "cat": "events", "zh": "Cobb and Co 圣诞马车体验", "en": "Cobb and Co Christmas carriage rides", "where": {"zh": "场次与地点请查官网", "en": "Check times and venue"}, "issue": "001", "end": "2026-12-22", "icon": "bell"},
-{"date": "2026-12-25", "cat": "meals", "zh": "圣诞节午餐：Huntly 与 Heathcote", "en": "Christmas Day lunches: Huntly and Heathcote", "where": {"zh": "Huntly Recreation Reserve 12点 · Heathcote Bowling Club 13点", "en": "Huntly Recreation Reserve noon · Heathcote Bowling Club 1pm"}, "issue": "001"}
+ {
+  "date": "2026-12-06",
+  "cat": "meals",
+  "zh": "Axedale 节日午餐",
+  "en": "Axedale festive lunch",
+  "where": {
+   "zh": "中午12:30 · Axedale Community Garden，80 McIvor Highway",
+   "en": "12.30pm · Axedale Community Garden, 80 McIvor Highway"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-06",
+  "cat": "events",
+  "zh": "Maiden Gully 圣诞颂歌",
+  "en": "Maiden Gully Christmas carols",
+  "where": {
+   "zh": "17:00–19:30",
+   "en": "5–7.30pm"
+  },
+  "issue": "001",
+  "icon": "music"
+ },
+ {
+  "date": "2026-12-07",
+  "cat": "meals",
+  "zh": "IMPACT 圣诞午餐",
+  "en": "IMPACT Christmas lunch",
+  "where": {
+   "zh": "上午11点开门，12点开餐 · 65–71 Mundy Street",
+   "en": "From 11am, lunch at noon · 65–71 Mundy Street"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "news",
+  "zh": "Love Your Local 圣诞快闪：Kangaroo Flat",
+  "en": "Love Your Local pop-up: Kangaroo Flat",
+  "where": {
+   "zh": "留好小票参加抽奖",
+   "en": "Keep your receipt to enter"
+  },
+  "issue": "001",
+  "icon": "gift"
+ },
+ {
+  "date": "2026-12-11",
+  "cat": "events",
+  "zh": "Kangaroo Flat 社区颂歌会",
+  "en": "Kangaroo Flat community carols",
+  "where": {
+   "zh": "傍晚6:30 · Church 与 Camp 街口",
+   "en": "6.30pm · Corner of Church and Camp Streets"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-11",
+  "cat": "news",
+  "zh": "Love Your Local 圣诞快闪：White Hills",
+  "en": "Love Your Local pop-up: White Hills",
+  "where": {
+   "zh": "留好小票参加抽奖",
+   "en": "Keep your receipt to enter"
+  },
+  "issue": "001",
+  "icon": "gift"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "zh": "月光市集",
+  "en": "Moonlight Market",
+  "where": {
+   "zh": "15:00–20:00 · Sidney Myer Place",
+   "en": "3–8pm · Sidney Myer Place"
+  },
+  "issue": "001",
+  "icon": "market"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "zh": "Bendigo 交响乐团《弥赛亚》",
+  "en": "Bendigo Symphony Orchestra: Messiah",
+  "where": {
+   "zh": "Sacred Heart Cathedral · 时间与票务请查官网",
+   "en": "Sacred Heart Cathedral · check time and tickets"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "zh": "《麦克白》（Mildly Monstrous 剧团）",
+  "en": "Macbeth by Mildly Monstrous",
+  "where": {
+   "zh": "The Engine Room · 场次请查官网",
+   "en": "The Engine Room · check sessions"
+  },
+  "issue": "001",
+  "end": "2026-12-20",
+  "icon": "mask"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "zh": "Marong、Axedale、Eaglehawk 三地颂歌会",
+  "en": "Carols in Marong, Axedale and Eaglehawk",
+  "where": {
+   "zh": "17:00 · 17:30 · 18:00",
+   "en": "5pm · 5.30pm · 6pm"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-14",
+  "cat": "meals",
+  "zh": "邻里中心圣诞午餐",
+  "en": "Neighbourhood Hub lunch",
+  "where": {
+   "zh": "上午11:30 · 155 Crook Street, Strathdale",
+   "en": "11.30am · 155 Crook Street, Strathdale"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-15",
+  "cat": "meals",
+  "zh": "Eaglehawk 自助午餐",
+  "en": "Eaglehawk buffet lunch",
+  "where": {
+   "zh": "11:00–13:30 · Uniting Church",
+   "en": "11am–1.30pm · Uniting Church"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-15",
+  "cat": "meals",
+  "zh": "The Village 圣诞午餐",
+  "en": "The Village Christmas lunch",
+  "where": {
+   "zh": "中午12:30 · 36 Russell Street, Quarry Hill",
+   "en": "12.30pm · 36 Russell Street, Quarry Hill"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-17",
+  "cat": "news",
+  "zh": "Love Your Local 圣诞快闪：View Street",
+  "en": "Love Your Local pop-up: View Street",
+  "where": {
+   "zh": "留好小票参加抽奖",
+   "en": "Keep your receipt to enter"
+  },
+  "issue": "001",
+  "icon": "gift"
+ },
+ {
+  "date": "2026-12-18",
+  "cat": "meals",
+  "zh": "Marong 社区圣诞晚餐",
+  "en": "Marong community dinner",
+  "where": {
+   "zh": "傍晚5:30 · Marong Community Hall，39 High Street",
+   "en": "5.30pm · Marong Community Hall, 39 High Street"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-18",
+  "cat": "news",
+  "zh": "Love Your Local 圣诞快闪：Bath Lane",
+  "en": "Love Your Local pop-up: Bath Lane",
+  "where": {
+   "zh": "留好小票参加抽奖",
+   "en": "Keep your receipt to enter"
+  },
+  "issue": "001",
+  "icon": "gift"
+ },
+ {
+  "date": "2026-12-18",
+  "cat": "news",
+  "zh": "Elmore 壁画征集截止",
+  "en": "Elmore mural applications close",
+  "where": {
+   "zh": "限 Elmore 或附近、持公共责任保险的艺术家",
+   "en": "Artists in or near Elmore with public liability insurance"
+  },
+  "issue": "001",
+  "icon": "brush"
+ },
+ {
+  "date": "2026-12-19",
+  "cat": "news",
+  "zh": "Love Your Local 圣诞快闪：Hargreaves Street Mall",
+  "en": "Love Your Local pop-up: Hargreaves Street Mall",
+  "where": {
+   "zh": "留好小票参加抽奖",
+   "en": "Keep your receipt to enter"
+  },
+  "issue": "001",
+  "icon": "gift"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "zh": "烛光颂歌会（Bendigo 扶轮社）",
+  "en": "Carols by Candlelight (Rotary Club of Bendigo)",
+  "where": {
+   "zh": "18:00–21:00 · Rosalind Park",
+   "en": "6–9pm · Rosalind Park"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "zh": "Cobb and Co 圣诞马车体验",
+  "en": "Cobb and Co Christmas carriage rides",
+  "where": {
+   "zh": "场次与地点请查官网",
+   "en": "Check times and venue"
+  },
+  "issue": "001",
+  "end": "2026-12-22",
+  "icon": "bell"
+ },
+ {
+  "date": "2026-12-25",
+  "cat": "meals",
+  "zh": "圣诞节午餐：Huntly 与 Heathcote",
+  "en": "Christmas Day lunches: Huntly and Heathcote",
+  "where": {
+   "zh": "Huntly Recreation Reserve 12点 · Heathcote Bowling Club 13点",
+   "en": "Huntly Recreation Reserve noon · Heathcote Bowling Club 1pm"
+  },
+  "issue": "001"
+ },
+ {
+  "date": "2026-12-08",
+  "cat": "events",
+  "icon": "star",
+  "zh": "The Greatest Christmas Show",
+  "en": "The Greatest Christmas Show",
+  "where": {
+   "zh": "晚上7:15 · Ulumbarra Theatre",
+   "en": "7.15pm · Ulumbarra Theatre"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-09",
+  "cat": "events",
+  "icon": "star",
+  "zh": "棒球免费体验",
+  "en": "Baseball Blast Off",
+  "where": {
+   "zh": "18:00–20:00 · Ken Wust Reserve, Quarry Hill",
+   "en": "6–8pm · Ken Wust Reserve, Quarry Hill"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-09",
+  "cat": "events",
+  "icon": "music",
+  "zh": "The Australian Bee Gees Show（致敬乐队）",
+  "en": "The Australian Bee Gees Show (tribute)",
+  "where": {
+   "zh": "晚上8点 · The Capital",
+   "en": "8pm · The Capital"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-09",
+  "end": "2026-12-11",
+  "cat": "events",
+  "icon": "bell",
+  "zh": "Apollo 圣诞独唱会",
+  "en": "Apollo Christmas Recital",
+  "where": {
+   "zh": "每晚8:30 · St Paul’s Cathedral",
+   "en": "8.30pm nightly · St Paul’s Cathedral"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "events",
+  "icon": "market",
+  "zh": "Showgrounds 暮光市集",
+  "en": "Showgrounds Twilight Market",
+  "where": {
+   "zh": "16:00–20:00 · Prince of Wales Showgrounds，免费",
+   "en": "4–8pm · Prince of Wales Showgrounds, free"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-10",
+  "cat": "events",
+  "icon": "music",
+  "zh": "Ian Moss 与 Troy Cassar-Daley",
+  "en": "Ian Moss and Troy Cassar-Daley",
+  "where": {
+   "zh": "晚上7:30 · Ulumbarra Theatre",
+   "en": "7.30pm · Ulumbarra Theatre"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "icon": "music",
+  "zh": "Itet 年终弦乐音乐会",
+  "en": "Itet Finale Concert",
+  "where": {
+   "zh": "下午2点 · The Capital",
+   "en": "2pm · The Capital"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "《天鹅湖》",
+  "en": "Swan Lake",
+  "where": {
+   "zh": "下午3点 · Ulumbarra Theatre",
+   "en": "3pm · Ulumbarra Theatre"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "icon": "brush",
+  "zh": "Rosie Deacon 装置展最后一天",
+  "en": "Rosie Deacon installation: last day",
+  "where": {
+   "zh": "10:00–16:00 · Bendigo Town Hall，免费",
+   "en": "10am–4pm · Bendigo Town Hall, free"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-16",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "Mall 免费太极",
+  "en": "Free tai chi in the Mall",
+  "where": {
+   "zh": "10:00–10:45 · Hargreaves Street Mall",
+   "en": "10–10.45am · Hargreaves Street Mall"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-19",
+  "cat": "events",
+  "icon": "mask",
+  "zh": "Sir Tony Robinson 讲谈",
+  "en": "An Audience with Sir Tony Robinson",
+  "where": {
+   "zh": "晚上7:30 · Ulumbarra Theatre",
+   "en": "7.30pm · Ulumbarra Theatre"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "icon": "tree",
+  "zh": "免费圣诞童话剧",
+  "en": "Free Christmas pantomime",
+  "where": {
+   "zh": "11:00–12:10 · St Paul’s Cathedral",
+   "en": "11am–12.10pm · St Paul’s Cathedral"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "icon": "info",
+  "zh": "Chess on the Hill",
+  "en": "Chess on the Hill",
+  "where": {
+   "zh": "10:00–12:00 · The Old Church on the Hill",
+   "en": "10am–noon · The Old Church on the Hill"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-22",
+  "cat": "news",
+  "icon": "pin",
+  "zh": "住宅停车政策意见截止",
+  "en": "Parking policy feedback closes",
+  "where": {
+   "zh": "网上提交，见来源页面",
+   "en": "Online, see source page"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-22",
+  "cat": "meals",
+  "icon": "market",
+  "zh": "圣诞快闪食品站",
+  "en": "Pop-Up Christmas Food Pantry",
+  "where": {
+   "zh": "下午1点 · St Paul’s Cathedral，6 Myers Street",
+   "en": "1pm · St Paul’s Cathedral, 6 Myers Street"
+  },
+  "issue": "002"
+ },
+ {
+  "date": "2026-12-23",
+  "cat": "meals",
+  "icon": "market",
+  "zh": "圣诞快闪食品站：Kangaroo Flat",
+  "en": "Pop-Up Christmas Food Pantry: Kangaroo Flat",
+  "where": {
+   "zh": "下午1点 · Gateway Park Function Centre，26 High Street",
+   "en": "1pm · Gateway Park Function Centre, 26 High Street"
+  },
+  "issue": "002"
+ }
 ]
