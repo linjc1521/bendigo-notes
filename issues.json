@@ -1,0 +1,26 @@
+{
+ "days": {
+  "zh": "周一、周三、周五",
+  "en": "Monday, Wednesday and Friday"
+ },
+ "issues": [
+  {
+   "id": "001",
+   "no": 1,
+   "date": "2026-12-05",
+   "title": {
+    "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
+    "en": "Christmas rolls in: free lunches, carols and a moonlit market"
+   },
+   "summary": {
+    "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
+    "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
+   },
+   "covers": {
+    "zh": "12月6日至25日",
+    "en": "6 to 25 December"
+   },
+   "audio": true
+  }
+ ]
+}

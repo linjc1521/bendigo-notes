@@ -1,0 +1,136 @@
+{
+ "id": "001",
+ "no": 1,
+ "date": "2026-12-05",
+ "title": {
+  "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
+  "en": "Christmas rolls in: free lunches, carols and a moonlit market"
+ },
+ "summary": {
+  "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
+  "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
+ },
+ "covers": {
+  "zh": "12月6日至25日",
+  "en": "6 to 25 December"
+ },
+ "intro": {
+  "zh": "早上好，Bendigo 的街坊们！圣诞季进城啦！今天很热闹：免费节日聚餐、星空下的颂歌会、月光市集，还有 Elmore 的一面墙，正等着一位画家。泡杯茶，咱们开始！",
+  "en": "Good morning, Bendigo! Christmas is rolling into town, and we’ve got a good one for you: free festive lunches, carols under the stars, a market by moonlight, and a blank wall in Elmore that could use an artist. Pop the kettle on. Let’s get into it."
+ },
+ "tabs": [
+  {
+   "id": "meals",
+   "zh": "免费聚餐",
+   "en": "Free meals"
+  },
+  {
+   "id": "events",
+   "zh": "活动日历",
+   "en": "What’s on"
+  },
+  {
+   "id": "news",
+   "zh": "社区消息",
+   "en": "Local news"
+  },
+  {
+   "id": "tips",
+   "zh": "出行清单",
+   "en": "Checklist"
+  }
+ ],
+ "html": "<section data-cat=\"meals\"><h2><span class=\"en\" lang=\"en\">A seat at the table: free festive meals</span><span class=\"zh\" lang=\"zh-CN\">餐桌上给您留了位子：免费节日聚餐</span></h2><p class=\"\"><span class=\"en\" lang=\"en\">The City of Greater Bendigo has listed free festive meals right through December, and everyone is welcome. Give the organiser a quick call first, so there’s enough to go round. Phone numbers are on the source page.</span><span class=\"zh\" lang=\"zh-CN\">大本迪戈市政府公布了整个12月的免费节日聚餐，人人都可以去。记得先给主办方打个电话，好让大家都吃得上，联系电话见来源页面。</span></p><p class=\"\"><span class=\"en\" lang=\"en\">The first is on Sunday 6 December, with lunch at the Axedale Community Garden, 80 McIvor Highway, from 12.30pm. On Monday 7 December, head to the Salvation Army cafe area at 65–71 Mundy Street: doors open at 11am and lunch is at noon.</span><span class=\"zh\" lang=\"zh-CN\">第一场在12月6日（周日）：中午12:30起，Axedale 社区花园（80 McIvor Highway）。12月7日（周一）到 65–71 Mundy Street 的救世军咖啡区，上午11点开门，12点开饭。</span></p><p class=\"\"><span class=\"en\" lang=\"en\">Monday 14 December brings lunch at the Neighbourhood Hub, 155 Crook Street, Strathdale, at 11.30am. On Tuesday 15 December you can take your pick: a buffet at the Eaglehawk Uniting Church (corner of Peg Leg and Kirkwood Roads) from 11am, or The Village lunch at the Old Church on the Hill, 36 Russell Street, Quarry Hill, at 12.30pm.</span><span class=\"zh\" lang=\"zh-CN\">12月14日（周一）上午11:30，Strathdale 邻里中心（155 Crook Street）有午餐。12月15日（周二）有两场可选：11点起 Eaglehawk 联合教会的自助餐（Peg Leg 与 Kirkwood 路口）；或中午12:30在 Quarry Hill 的 Old Church on the Hill（36 Russell Street）参加 The Village 午餐。</span></p><p class=\"\"><span class=\"en\" lang=\"en\">On Friday 18 December, there’s dinner at the Marong Community Hall, 39 High Street, at 5.30pm. And on Christmas Day itself, lunch is on at the Huntly Recreation Reserve at noon and the Heathcote Bowling Club at 1pm. Nobody needs to spend it alone. More lunches are listed for 22 and 24 December.</span><span class=\"zh\" lang=\"zh-CN\">12月18日（周五）傍晚5:30，在 Marong 社区礼堂（39 High Street）一起吃晚饭。圣诞节当天也有：中午12点在 Huntly Recreation Reserve，下午1点在 Heathcote Bowling Club。这个圣诞，谁都不用一个人过。12月22日和24日另有活动。</span></p><details class=\"card more\"><summary><span class=\"en\" lang=\"en\">Times and addresses</span><span class=\"zh\" lang=\"zh-CN\">时间地址一览</span></summary><ul class=\"list\"><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Sun 6 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月6日<br>周日</span></div><div><h3><span class=\"en\" lang=\"en\">Axedale festive lunch</span><span class=\"zh\" lang=\"zh-CN\">Axedale 节日午餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">12.30pm · Axedale Community Garden, 80 McIvor Highway</span><span class=\"zh\" lang=\"zh-CN\">中午12:30 · Axedale Community Garden，80 McIvor Highway</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Mon 7 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月7日<br>周一</span></div><div><h3><span class=\"en\" lang=\"en\">IMPACT Christmas lunch</span><span class=\"zh\" lang=\"zh-CN\">IMPACT 圣诞午餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">From 11am, lunch at noon · Salvation Army cafe area, 65–71 Mundy Street, Bendigo</span><span class=\"zh\" lang=\"zh-CN\">上午11点开门，12点开餐 · 救世军咖啡区，65–71 Mundy Street</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Fri 11 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月11日<br>周五</span></div><div><h3><span class=\"en\" lang=\"en\">Kangaroo Flat community carols</span><span class=\"zh\" lang=\"zh-CN\">Kangaroo Flat 社区颂歌会</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">6.30pm · Corner of Church and Camp Streets, opposite Aldi</span><span class=\"zh\" lang=\"zh-CN\">傍晚6:30 · Church 与 Camp 街口（Aldi 对面）</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Mon 14 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月14日<br>周一</span></div><div><h3><span class=\"en\" lang=\"en\">Neighbourhood Hub lunch</span><span class=\"zh\" lang=\"zh-CN\">邻里中心圣诞午餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">11.30am · 155 Crook Street, Strathdale</span><span class=\"zh\" lang=\"zh-CN\">上午11:30 · 155 Crook Street, Strathdale</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Tue 15 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月15日<br>周二</span></div><div><h3><span class=\"en\" lang=\"en\">Eaglehawk buffet lunch</span><span class=\"zh\" lang=\"zh-CN\">Eaglehawk 自助午餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">11am–1.30pm · Uniting Church, corner Peg Leg and Kirkwood Roads</span><span class=\"zh\" lang=\"zh-CN\">11:00–13:30 · Uniting Church，Peg Leg 与 Kirkwood 路口</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Tue 15 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月15日<br>周二</span></div><div><h3><span class=\"en\" lang=\"en\">The Village Christmas lunch</span><span class=\"zh\" lang=\"zh-CN\">The Village 圣诞午餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">12.30pm · The Old Church on the Hill, 36 Russell Street, Quarry Hill</span><span class=\"zh\" lang=\"zh-CN\">中午12:30 · The Old Church on the Hill，36 Russell Street, Quarry Hill</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Fri 18 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月18日<br>周五</span></div><div><h3><span class=\"en\" lang=\"en\">Marong community dinner</span><span class=\"zh\" lang=\"zh-CN\">Marong 社区圣诞晚餐</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">5.30pm · Marong Community Hall, 39 High Street</span><span class=\"zh\" lang=\"zh-CN\">傍晚5:30 · Marong Community Hall，39 High Street</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Fri 25 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月25日<br>周五</span></div><div><h3><span class=\"en\" lang=\"en\">Christmas Day: Huntly and Heathcote</span><span class=\"zh\" lang=\"zh-CN\">圣诞节当天：Huntly 与 Heathcote</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">Huntly Recreation Reserve, noon · Heathcote Bowling Club, 1pm</span><span class=\"zh\" lang=\"zh-CN\">Huntly Recreation Reserve 中午12点 · Heathcote Bowling Club 下午1点</span></p></div></li></ul></details><a class=\"src\" href=\"https://www.bendigo.vic.gov.au/about-us/news-and-media/residents-invited-celebrate-free-community-festive-meal-events\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：City of Greater Bendigo ↗</a></section><section data-cat=\"events\"><h2><span class=\"en\" lang=\"en\">Warm up those singing voices: carols and markets</span><span class=\"zh\" lang=\"zh-CN\">清清嗓子：颂歌与市集</span></h2><p class=\"\"><span class=\"en\" lang=\"en\">Carols are in Maiden Gully on Sunday 6 December from 5pm to 7.30pm. Kangaroo Flat follows on Friday 11 December at 6.30pm, at the corner of Church and Camp Streets, opposite Aldi. On Sunday 13 December, it’s Marong at 5pm, Axedale at 5.30pm and Eaglehawk at 6pm.</span><span class=\"zh\" lang=\"zh-CN\">12月6日（周日）17:00–19:30，Maiden Gully 颂歌会。12月11日（周五）18:30轮到 Kangaroo Flat，地点在 Church 与 Camp 街口（Aldi 对面）。12月13日（周日）：Marong 17:00，Axedale 17:30，Eaglehawk 18:00。</span></p><p class=\"\"><span class=\"en\" lang=\"en\">The big one is the Rotary Club of Bendigo’s Carols by Candlelight in Rosalind Park on Sunday 20 December, from 6pm to 9pm.</span><span class=\"zh\" lang=\"zh-CN\">压轴的是扶轮社的烛光颂歌会：12月20日（周日）18:00–21:00，Rosalind Park。</span></p><p class=\"\"><span class=\"en\" lang=\"en\">On Saturday 12 December, the Moonlight Market lights up Sidney Myer Place from 3pm to 8pm. Christmas carriage rides run from 20 to 22 December; check times and venue before you go.</span><span class=\"zh\" lang=\"zh-CN\">12月12日（周六）15:00–20:00，月光市集在 Sidney Myer Place 亮灯。12月20日至22日有圣诞马车体验，场次与地点请先查官网。</span></p><a class=\"src\" href=\"https://www.bendigosummerintheparks.com/find-an-event\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：Bendigo Summer in the Parks ↗</a><h2 class=\"head\"><span class=\"badge o\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-mask\"/></svg></span><span><span class=\"en\" lang=\"en\">On stage: Messiah and Macbeth</span><span class=\"zh\" lang=\"zh-CN\">舞台上：《弥赛亚》与《麦克白》</span></span></h2><p class=\"\"><span class=\"en\" lang=\"en\">The Bendigo Symphony Orchestra performs Handel’s Messiah at Sacred Heart Cathedral on 12 December. If you like your drama darker, Macbeth is at The Engine Room from 12 to 20 December. Check times and tickets before you go.</span><span class=\"zh\" lang=\"zh-CN\">12月12日，Bendigo 交响乐团在圣心大教堂演出亨德尔的《弥赛亚》。喜欢看戏的朋友，《麦克白》12月12日至20日在 The Engine Room 上演。时间与票务请先查官网。</span></p><details class=\"card more\"><summary><span class=\"en\" lang=\"en\">Times and addresses</span><span class=\"zh\" lang=\"zh-CN\">时间地址一览</span></summary><ul class=\"list\"><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Sun 6 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月6日<br>周日</span></div><div><h3><span class=\"en\" lang=\"en\">Maiden Gully Christmas carols</span><span class=\"zh\" lang=\"zh-CN\">Maiden Gully 圣诞颂歌</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">5–7.30pm</span><span class=\"zh\" lang=\"zh-CN\">17:00–19:30</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Sat 12 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月12日<br>周六</span></div><div><h3><span class=\"en\" lang=\"en\">Moonlight Market</span><span class=\"zh\" lang=\"zh-CN\">月光市集</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">3–8pm · Sidney Myer Place</span><span class=\"zh\" lang=\"zh-CN\">15:00–20:00 · Sidney Myer Place</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Sun 13 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月13日<br>周日</span></div><div><h3><span class=\"en\" lang=\"en\">Carols in Marong, Axedale and Eaglehawk</span><span class=\"zh\" lang=\"zh-CN\">Marong、Axedale、Eaglehawk 三地颂歌会</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">Marong 5pm · Axedale 5.30pm · Eaglehawk 6pm</span><span class=\"zh\" lang=\"zh-CN\">Marong 17:00 · Axedale 17:30 · Eaglehawk 18:00</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">Sun 20 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月20日<br>周日</span></div><div><h3><span class=\"en\" lang=\"en\">Carols by Candlelight (Rotary Club of Bendigo)</span><span class=\"zh\" lang=\"zh-CN\">烛光颂歌会（Bendigo 扶轮社）</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">6–9pm · Rosalind Park</span><span class=\"zh\" lang=\"zh-CN\">18:00–21:00 · Rosalind Park</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">20–22 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月20–22日</span></div><div><h3><span class=\"en\" lang=\"en\">Cobb and Co Christmas carriage rides</span><span class=\"zh\" lang=\"zh-CN\">Cobb and Co 圣诞马车体验</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">Evenings from 6pm on 20 Dec · check times and venue</span><span class=\"zh\" lang=\"zh-CN\">20日傍晚6点起 · 场次与地点请查官网</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">12 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月12日</span></div><div><h3><span class=\"en\" lang=\"en\">Bendigo Symphony Orchestra: Messiah</span><span class=\"zh\" lang=\"zh-CN\">Bendigo 交响乐团《弥赛亚》</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">Sacred Heart Cathedral · check time and tickets</span><span class=\"zh\" lang=\"zh-CN\">Sacred Heart Cathedral · 时间与票务请查官网</span></p></div></li><li class=\"row\"><div class=\"date\"><span class=\"en\" lang=\"en\">12–20 Dec</span><span class=\"zh\" lang=\"zh-CN\">12月12–20日</span></div><div><h3><span class=\"en\" lang=\"en\">Macbeth by Mildly Monstrous</span><span class=\"zh\" lang=\"zh-CN\">《麦克白》（Mildly Monstrous 剧团）</span></h3><p class=\"mut\"><span class=\"en\" lang=\"en\">The Engine Room · check sessions</span><span class=\"zh\" lang=\"zh-CN\">The Engine Room · 场次请查官网</span></p></div></li></ul></details><a class=\"src\" href=\"https://www.bendigoregion.com.au/arts-culture-theatres/whats-on\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：Capital Venues &amp; Events ↗</a></section><section data-cat=\"news\"><h2><span class=\"en\" lang=\"en\">Around town</span><span class=\"zh\" lang=\"zh-CN\">城里新鲜事</span></h2><article class=\"card\"><span class=\"tag orange\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-gift\"/></svg><span class=\"en\" lang=\"en\">Shop local</span><span class=\"zh\" lang=\"zh-CN\">本地消费</span></span><h3><span class=\"en\" lang=\"en\">Shop local and you could win</span><span class=\"zh\" lang=\"zh-CN\">本地消费，有机会抽奖</span></h3><p class=\"\"><span class=\"en\" lang=\"en\">Love Your Local Christmas pop-ups visit Kangaroo Flat on 10 December, White Hills on the 11th, View Street on the 17th, Bath Lane on the 18th and Hargreaves Street Mall on the 19th. Hang on to your receipt and drop by the stand. No minimum spend.</span><span class=\"zh\" lang=\"zh-CN\">Love Your Local 圣诞快闪：12月10日到 Kangaroo Flat，11日 White Hills，17日 View Street，18日 Bath Lane，19日 Hargreaves Street Mall。留好小票，去摊位填表就行，没有最低消费。</span></p><a class=\"src\" href=\"https://www.bendigo.vic.gov.au/about-us/news-and-media/love-your-local-and-win-christmas\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：City of Greater Bendigo ↗</a></article><article class=\"card\"><span class=\"tag blue\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-brush\"/></svg><span class=\"en\" lang=\"en\">Arts</span><span class=\"zh\" lang=\"zh-CN\">艺术</span></span><h3><span class=\"en\" lang=\"en\">Artists, listen up: Elmore wants a mural</span><span class=\"zh\" lang=\"zh-CN\">画画的朋友注意：Elmore 征集壁画</span></h3><p class=\"\"><span class=\"en\" lang=\"en\">There’s an 18 square metre wall waiting at Railway Village Green. The fee is $8,000, including labour and materials. It’s open to artists in or near Elmore with public liability insurance, and applications close on 18 December.</span><span class=\"zh\" lang=\"zh-CN\">Railway Village Green 有一面18平方米的墙，费用8,000澳元，含人工和材料。要求是住在 Elmore 或附近、并持有公共责任保险的艺术家，12月18日截止。</span></p><a class=\"src\" href=\"https://www.bendigo.vic.gov.au/about-us/news-and-media/expressions-interest-open-elmore-mural\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：City of Greater Bendigo ↗</a></article><article class=\"card\"><span class=\"tag \"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-star\"/></svg><span class=\"en\" lang=\"en\">Young people</span><span class=\"zh\" lang=\"zh-CN\">青年</span></span><h3><span class=\"en\" lang=\"en\">A big cheer for our young people</span><span class=\"zh\" lang=\"zh-CN\">为年轻人鼓个掌</span></h3><p class=\"\"><span class=\"en\" lang=\"en\">The third Greater Bendigo Youth Awards have honoured locals aged 12 to 25, and their efforts included raising more than $11,000 for the Black Dog Institute. Winners will be nominated for Young Citizen of the Year, announced in January 2027. Brilliant work.</span><span class=\"zh\" lang=\"zh-CN\">第三届 Greater Bendigo 青年奖表彰了12至25岁的本地年轻人，其中就有人为 Black Dog Institute 筹到了11,000多澳元。获奖者将获提名年度青年公民，结果2027年1月公布。了不起！</span></p><a class=\"src\" href=\"https://timesnewsgroup.com.au/bendigotimes/news/youth-awards-honourees-show-citys-future-looks-bright/\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：Bendigo Times ↗</a></article><article class=\"card\"><span class=\"tag orange\"><svg class=\"ic\" aria-hidden=\"true\"><use href=\"#i-tree\"/></svg><span class=\"en\" lang=\"en\">Festive</span><span class=\"zh\" lang=\"zh-CN\">节日</span></span><h3><span class=\"en\" lang=\"en\">The Rosalind Park tree is yours every night</span><span class=\"zh\" lang=\"zh-CN\">Rosalind Park 的圣诞树，每晚都能看</span></h3><p class=\"\"><span class=\"en\" lang=\"en\">Weather moved the lighting to 4 December. Organisers say you can enjoy the Christmas tree every night this month.</span><span class=\"zh\" lang=\"zh-CN\">点灯仪式因天气改在12月4日举行。主办方介绍，整个12月每晚都可以观赏。</span></p><a class=\"src\" href=\"https://www.bendigosummerintheparks.com/find-an-event/bendigo-christmas-tree-light\" target=\"_blank\" rel=\"noopener\"><span class=\"en\" lang=\"en\">Source</span><span class=\"zh\" lang=\"zh-CN\">来源</span>：Bendigo Summer in the Parks ↗</a></article></section><section data-cat=\"tips\"><h2><span class=\"en\" lang=\"en\">Before you head out: four quick ones</span><span class=\"zh\" lang=\"zh-CN\">出门前，四个小提醒</span></h2><div class=\"card\"><label><input type=\"checkbox\"><span class=\"en\" lang=\"en\">Check the official page for changes, especially after a storm</span><span class=\"zh\" lang=\"zh-CN\">查一下官方页面有没有改期，特别是暴雨之后</span></label><label><input type=\"checkbox\"><span class=\"en\" lang=\"en\">Call ahead for the free meals</span><span class=\"zh\" lang=\"zh-CN\">免费聚餐先打电话</span></label><label><input type=\"checkbox\"><span class=\"en\" lang=\"en\">Take water, a hat and sunscreen</span><span class=\"zh\" lang=\"zh-CN\">带好水、帽子和防晒霜</span></label><label><input type=\"checkbox\"><span class=\"en\" lang=\"en\">Bring a rug or a chair for the carols</span><span class=\"zh\" lang=\"zh-CN\">听颂歌带张垫子或折叠椅</span></label></div><p class=\"\"><span class=\"en\" lang=\"en\">Be kind, say hello to someone on your street, and have a lovely weekend, Bendigo. Cheerio!</span><span class=\"zh\" lang=\"zh-CN\">见到邻居打个招呼，祝您周末愉快，咱们下次见！</span></p></section>",
+ "audio": {
+  "zh": {
+   "src": "audio/001-zh.mp3",
+   "length": 227.7,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     23.72
+    ],
+    [
+     "carols",
+     77.74
+    ],
+    [
+     "town",
+     124.28
+    ],
+    [
+     "tips",
+     180.4
+    ],
+    [
+     "signoff",
+     198.43
+    ]
+   ]
+  },
+  "en": {
+   "src": "audio/001-en.mp3",
+   "length": 220.9,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     22.67
+    ],
+    [
+     "carols",
+     76.12
+    ],
+    [
+     "town",
+     122.83
+    ],
+    [
+     "tips",
+     178.09
+    ],
+    [
+     "signoff",
+     192.22
+    ]
+   ]
+  }
+ },
+ "chapters": {
+  "start": {
+   "zh": "开场",
+   "en": "Opening"
+  },
+  "meals": {
+   "zh": "免费聚餐",
+   "en": "Free meals"
+  },
+  "carols": {
+   "zh": "颂歌与市集",
+   "en": "Carols and markets"
+  },
+  "town": {
+   "zh": "城里新鲜事",
+   "en": "Around town"
+  },
+  "tips": {
+   "zh": "出门提醒",
+   "en": "Before you go"
+  },
+  "signoff": {
+   "zh": "结束语",
+   "en": "Sign-off"
+  }
+ },
+ "foot": {
+  "zh": "根据2026年12月5日可查到的公开信息整理，由 AI 协助摘写。本刊与市政府及任何机构无隶属关系。活动信息可能变动，出发前请以来源页面为准。",
+  "en": "Compiled from public sources on 5 December 2026 and summarised with AI help. Not affiliated with any council or organisation. Details can change, so check the source before you go."
+ }
+}

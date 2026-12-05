@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bendigo 街坊笔记</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--fs:17px;--bg:#F3F4F6;--card:#FFFFFF;--ink:#1B1C1F;--mut:#53565D;--line:#D6D8DD;--acc:#0058B8;--fill:#0062CC;--on:#FFFFFF;--blue:#E0EDFC;--orange:#FDEBDD;--grey:#E7E9ED;--a:#2F7DE1;--b:#F29A4A}
+:root[data-theme="dark"]{--bg:#000000;--card:#17181A;--ink:#F4F5F7;--mut:#A9ACB3;--line:#333539;--acc:#6CB2FF;--fill:#6CB2FF;--on:#00101F;--blue:#0F2742;--orange:#3A2413;--grey:#26272B;--a:#3D8BEF;--b:#F2A45C}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:var(--fs);line-height:1.7;overflow-wrap:anywhere}
+html[data-lang="zh"] .en,html[data-lang="en"] .zh{display:none}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding-left:clamp(16px,5vw,40px);padding-right:clamp(16px,5vw,40px)}
+button,.btn{font-family:inherit;font-size:14px;font-weight:600;line-height:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap;text-decoration:none}
+.primary{background:var(--fill);border-color:var(--fill);color:var(--on)}
+button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}h1:focus{outline:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol><symbol id="i-archive" viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v10h14V9M10 13h4"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3 3.500 15 0 18M12 3c-3.500 3-3.500 15 0 18"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol><symbol id="i-meal" viewBox="0 0 24 24"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-2.500 1.500-3.500 5-3.500 10H17"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-3 1.700M7 9h7M7 12h7M7 15h4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M4 6.500l2 2 3.500-3.500M4 15.500l2 2 3.500-3.500M13 7h7M13 16h7"/></symbol><symbol id="i-gift" viewBox="0 0 24 24"><path d="M5 11h14v9H5zM3 7h18v4H3zM12 7v13M12 7C8 7 6.500 3.500 9 3.500S12 7 12 7zM12 7c4 0 5.500-3.500 3-3.500S12 7 12 7z"/></symbol><symbol id="i-brush" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c2 0 2-1.500 1.500-2.500s0-2.500 2-2.500H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10z"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/><circle cx="11" cy="7.5" r="1" fill="currentColor"/><circle cx="16" cy="9" r="1" fill="currentColor"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.9-4.400 4.300 1 6.100L12 17l-5.400 2.900 1-6.100-4.400-4.300 6.100-.9z"/></symbol><symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 3l5 6h-2.500l4.500 6H5l4.500-6H7zM12 15v6"/></symbol><symbol id="i-mask" viewBox="0 0 24 24"><path d="M5 4h14v8a7 7 0 0 1-14 0zM9 9h.01M15 9h.01M8.500 13c2 2.500 5 2.500 7 0"/></symbol><symbol id="i-market" viewBox="0 0 24 24"><path d="M3.500 9L5 4h14l1.500 5M3.500 9a2.830 2.830 0 0 0 5.660 0 2.840 2.840 0 0 0 5.680 0 2.830 2.830 0 0 0 5.660 0M5 12v8h14v-8M10 20v-5h4v5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol><symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 17v-5a8 8 0 0 1 16 0v5M4 14h3v6H5.500A1.500 1.500 0 0 1 4 18.500zM20 14h-3v6h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.500 5v14M15.500 5v14" stroke-width="3"/></symbol><symbol id="i-stop" viewBox="0 0 24 24"><path d="M6.500 6.500h11v11h-11z" fill="currentColor"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.700 0l3-3A4 4 0 0 0 13 5.300l-1.500 1.500M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1.500-1.500"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z M8.500 12l2.500 2.500 4.500-5"/></symbol></svg>
+<style>
+:root{--oink:#9A4B00}:root[data-theme="dark"]{--oink:#F2A45C}
+.ic{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em}
+.badge{width:40px;height:40px;flex:none;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:var(--acc)}
+.badge .ic{width:22px;height:22px}.badge.o{background:var(--orange);color:var(--oink)}
+.head{display:flex;align-items:center;gap:12px}.head .badge{width:34px;height:34px;border-radius:10px}.head .badge .ic{width:19px;height:19px}
+.props b{display:flex;align-items:center;gap:6px}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:2px 10px;border-radius:99px}
+.ticket{width:56px;flex:none;align-self:flex-start;display:flex;flex-direction:column;align-items:center;line-height:1.2;padding:7px 0 6px;border-radius:12px;background:var(--blue);color:var(--acc);font-size:.8em;font-weight:600}
+.ticket b{font-size:1.75em;line-height:1.1}.ticket.o{background:var(--orange);color:var(--oink)}
+.grow{flex:1;min-width:0}.row>.badge{align-self:center;width:36px;height:36px}
+.btn .ic,button .ic{width:18px;height:18px}
+</style>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;padding-top:6px;padding-bottom:6px}
+.nav{display:flex;gap:2px}.nav a{display:inline-flex;gap:6px;align-items:center;min-height:44px;padding:0 10px;font-size:14px;font-weight:600;text-decoration:none;color:var(--mut)}.nav a:first-child{padding-left:0;color:var(--ink)}
+.ctrl{display:flex;gap:6px;align-items:center}.ctrl button{padding:0 10px}#pct{font-size:12px;color:var(--mut);min-width:36px;text-align:center}
+.cover{display:block;width:100%;height:clamp(96px,18vw,170px);background:var(--card)}
+main{display:flex;flex-direction:column;gap:20px;padding-bottom:140px}
+.view{display:flex;flex-direction:column;gap:20px}
+.icon{width:72px;height:72px;margin-top:-36px;position:relative;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+h1{font-size:calc(var(--fs)*1.8 + 1vw);line-height:1.2;letter-spacing:-.02em}
+h2{font-size:calc(var(--fs)*1.35);line-height:1.3;margin-top:12px;scroll-margin-top:120px}h3{font-size:calc(var(--fs)*1.1);line-height:1.4}
+.mut{color:var(--mut)}.small{font-size:.85em}
+.props{font-size:.88em;display:flex;flex-direction:column;gap:4px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.props div{display:flex;gap:12px}.props b{width:96px;flex:none;font-weight:400;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,24px);display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.tag{font-size:.78em;font-weight:600;border-radius:4px;padding:1px 8px;background:var(--grey)}.tag.blue{background:var(--blue)}.tag.orange{background:var(--orange)}
+.list{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 clamp(14px,3vw,22px)}
+.row{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}li:last-child>.row,li.row:last-child{border-bottom:0}
+.date{width:5.4em;flex:none;font-weight:700;color:var(--acc);font-size:.9em}
+.callout{display:flex;gap:12px;padding:16px;border-radius:10px;background:var(--blue)}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--b);flex:none;margin-top:.55em}
+footer{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+
+<header class="top"><div class="wrap">
+<nav class="nav" aria-label="导航 Navigation">
+<a href="#home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span class="zh">街坊笔记</span><span class="en">Neighbourly Notes</span></a>
+<a href="#archive"><svg class="ic" aria-hidden="true"><use href="#i-archive"/></svg><span class="zh">往期</span><span class="en">Archive</span></a>
+<a href="#about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span class="zh">关于</span><span class="en">About</span></a>
+</nav>
+<div class="ctrl" role="group" aria-label="阅读设置 Reading settings">
+<button type="button" id="minus" aria-label="缩小字号 Smaller text">A−</button><span id="pct">100%</span>
+<button type="button" id="plus" aria-label="放大字号 Larger text">A+</button>
+<button type="button" id="lang" aria-label="切换语言 Switch language"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span class="zh">EN</span><span class="en">中文</span></button>
+<button type="button" id="theme" aria-label="切换明暗 Light or dark"><svg class="ic" aria-hidden="true"><use href="#i-moon"/></svg></button>
+</div></div></header>
+
+<svg class="cover" viewBox="0 0 1200 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="530" cy="90" r="64" fill="var(--a)"/><circle cx="600" cy="90" r="64" fill="var(--b)" opacity=".85"/><circle cx="670" cy="90" r="64" fill="none" stroke="var(--a)" stroke-width="3"/><use href="#i-calendar" x="262" y="34" width="46" height="46" fill="none" stroke="var(--a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/><use href="#i-meal" x="352" y="56" width="44" height="44" fill="none" stroke="var(--b)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/><use href="#i-pin" x="410" y="24" width="32" height="32" fill="none" stroke="var(--a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/><use href="#i-spark" x="300" y="80" width="24" height="24" fill="none" stroke="var(--b)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><use href="#i-music" x="778" y="32" width="44" height="44" fill="none" stroke="var(--b)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/><use href="#i-news" x="852" y="96" width="48" height="48" fill="none" stroke="var(--a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/><use href="#i-tree" x="898" y="28" width="38" height="38" fill="none" stroke="var(--a)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/><use href="#i-spark" x="790" y="116" width="24" height="24" fill="none" stroke="var(--b)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/></svg>
+
+<main class="wrap">
+
+<!-- ============ HOME ============ -->
+<div class="view" id="home">
+<style>
+.hero{border-top:5px solid var(--fill)}.hero h3{font-size:calc(var(--fs)*1.5);line-height:1.3}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:2px;min-height:88px}
+.tile b{margin-top:8px}.tile:hover{border-color:var(--fill)}
+.month{font-size:.85em;font-weight:700;color:var(--mut);margin-top:6px}
+#search{width:100%;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+</style>
+<div class="icon" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></div>
+<h1 tabindex="-1"><span class="zh">Bendigo 街坊笔记</span><span class="en">Bendigo Neighbourly Notes</span></h1>
+<p class="mut"><span class="zh">社区新闻和活动，能读也能听。中英双语。</span><span class="en">Community news and events, to read or to hear. In Chinese and English.</span></p>
+<div class="props">
+<div><b><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span class="zh">更新</span><span class="en">Schedule</span></b><span><span class="zh">计划每周三更：<span class="days-zh">周一、周三、周五</span></span><span class="en">Planned three times a week: <span class="days-en">Monday, Wednesday and Friday</span></span></span></div>
+<div><b><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span class="zh">地区</span><span class="en">Area</span></b><span><span class="zh">Bendigo 及周边</span><span class="en">Bendigo and surrounds</span></span></div>
+<div><b><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span class="zh">说明</span><span class="en">Status</span></b><span><span class="zh">试刊预览，非官方刊物</span><span class="en">Draft preview, unofficial</span></span></div>
+</div>
+<p id="error" class="card" role="alert" hidden><span class="zh">内容暂时无法加载，请刷新页面。</span><span class="en">Content could not load. Please reload the page.</span></p>
+
+<h2 class="head"><span class="badge o"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span><span class="zh">最新一期</span><span class="en">Latest issue</span></h2>
+<article class="card hero" id="hero"><p class="mut"><span class="zh">正在加载…</span><span class="en">Loading…</span></p></article>
+
+<div id="upBlock" hidden>
+<div class="view">
+<h2 class="head"><span class="badge "><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span><span class="zh">接下来的活动</span><span class="en">Coming up</span></h2>
+<ul class="list" id="upcoming"></ul>
+<button type="button" id="more"></button>
+<p class="small mut"><span class="zh">出发前请打开对应那一期，以来源页面为准。</span><span class="en">Open the issue and check the source page before you go.</span></p>
+</div></div>
+
+<h2 class="head"><span class="badge o"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg></span><span class="zh">按栏目看</span><span class="en">Browse by topic</span></h2>
+<div class="tiles" id="tiles"></div>
+
+<h2 class="head" id="sec-archive"><span class="badge "><svg class="ic" aria-hidden="true"><use href="#i-archive"/></svg></span><span class="zh">往期</span><span class="en">All issues</span></h2>
+<input type="search" id="search" hidden aria-label="搜索往期 Search issues" placeholder="搜索 Search">
+<div class="view" id="archive-list"></div>
+<p class="small mut"><span class="zh">以后每一期都会出现在这里，网址不变。</span><span class="en">Every new issue will appear here, at the same web address.</span></p>
+
+<h2 class="head" id="sec-about"><span class="badge o"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span class="zh">关于本刊</span><span class="en">About</span></h2>
+<div class="card">
+<p class="head"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><span class="grow"><span class="zh">内容根据公开信息整理，由 AI 协助摘写，每条消息附来源链接。</span><span class="en">Items are compiled from public sources with AI help, and each links to its source.</span></span></p>
+<p class="head"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="grow"><span class="zh">本刊与市政府及任何机构无隶属关系。“街坊电台”是本刊的栏目名称，不是持牌电台。</span><span class="en">Not affiliated with any council or organisation. “Neighbourly Radio” is the name of this feature, not a licensed station.</span></span></p>
+<p class="head"><span class="badge"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span class="grow"><span class="zh">活动信息可能变动，出发前请以来源页面为准。</span><span class="en">Details can change, so check the source before you go.</span></span></p>
+</div>
+</div>
+
+<!-- ============ ISSUE ============ -->
+<div class="view" id="issue" hidden>
+<style>
+.back{align-self:flex-start;margin-top:12px}
+.tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-radius:0;border-bottom:2px solid transparent;color:var(--mut)}.tabs button[aria-pressed="true"]{color:var(--acc);border-bottom-color:var(--fill)}
+.player{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.meter{flex:1 1 180px;min-width:0;font-size:13px;color:var(--mut)}
+.bar{height:14px;cursor:pointer;background:linear-gradient(var(--line),var(--line)) center/100% 4px no-repeat}.bar i{display:block;height:4px;margin-top:5px;width:0;background:var(--fill)}
+.chapters{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:6px}.chapters button{font-size:13px;padding:0 10px}.chapters button[aria-pressed="true"]{border-color:var(--fill);color:var(--fill)}
+#body{display:flex;flex-direction:column;gap:20px}#body section{display:flex;flex-direction:column;gap:14px}#body h2{margin-top:8px}
+.src{font-size:.85em;display:inline-flex;min-height:44px;align-items:center}
+.more summary{cursor:pointer;font-weight:600;min-height:32px}.more .list{width:100%}
+label{display:flex;gap:12px;align-items:center;min-height:44px}input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--fill)}
+.pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+</style>
+<a class="btn back" href="#home"><svg class="ic" aria-hidden="true"><use href="#i-left"/></svg><span class="zh">返回主页</span><span class="en">Home</span></a>
+<h1 tabindex="-1" id="title"></h1>
+<div class="props" id="props"></div>
+<div class="callout"><span class="dot" aria-hidden="true"></span><p id="intro"></p></div>
+<div class="player" id="player">
+<button type="button" class="primary" id="play"></button>
+<button type="button" id="stop"><svg class="ic" aria-hidden="true"><use href="#i-stop"/></svg><span class="zh">停止</span><span class="en">Stop</span></button>
+<div class="meter"><span id="status" aria-live="polite"></span><div class="bar" id="bar"><i></i></div></div>
+<div class="chapters" id="chapters"></div>
+</div>
+<nav class="tabs" id="tabs" aria-label="栏目 Sections"></nav>
+<div id="body"></div>
+<div class="pager" id="pager"></div>
+<footer id="foot"></footer>
+</div>
+</main>
+
+<!-- ============ MINI PLAYER ============ -->
+<style>
+.mini{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+.mini .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:10px}
+.mini .meter{flex:1}.mini a{display:block;color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+<div class="mini" id="mini" hidden><div class="wrap">
+<button type="button" class="primary" id="mplay"></button>
+<div class="meter"><a id="mtitle" href="#latest"></a><span id="mtime"></span><div class="bar" id="mbar"><i></i></div></div>
+<button type="button" id="mclose" aria-label="关闭播放器 Close player"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+</div></div>
+<audio id="audio" preload="none"></audio>
+
+<script>
+(function(){
+var root=document.documentElement,$=function(i){return document.getElementById(i)},audio=$('audio');
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function I(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function T(zh,en){return '<span class="zh" lang="zh-CN">'+zh+'</span><span class="en" lang="en">'+en+'</span>'}
+function B(o){return T(esc(o.zh),esc(o.en))}
+
+/* reading settings */
+var sizes=[15,17,19,21,23],size=1,s=parseInt(get('fs'),10);if(s>=0&&s<5)size=s;
+function applySize(){root.style.setProperty('--fs',sizes[size]+'px');$('pct').textContent=Math.round(sizes[size]/17*100)+'%';$('minus').disabled=size===0;$('plus').disabled=size===4;set('fs',size)}
+$('minus').onclick=function(){size=Math.max(0,size-1);applySize()};
+$('plus').onclick=function(){size=Math.min(4,size+1);applySize()};
+var theme=get('theme')||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+function applyTheme(){root.setAttribute('data-theme',theme);$('theme').innerHTML=I(theme==='dark'?'sun':'moon')}
+$('theme').onclick=function(){theme=theme==='dark'?'light':'dark';set('theme',theme);applyTheme()};
+var lang=get('lang')==='en'?'en':'zh';
+function applyLang(){root.setAttribute('data-lang',lang);root.lang=lang==='zh'?'zh-CN':'en'}
+applySize();applyTheme();applyLang();
+
+/* dates */
+var WZ='日一二三四五六',WE=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],ME=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function parts(iso){var p=iso.split('-').map(Number),d=new Date(Date.UTC(p[0],p[1]-1,p[2]));return{y:p[0],m:p[1],d:p[2],w:d.getUTCDay()}}
+function shortDate(iso){var p=parts(iso);return T(p.m+'月'+p.d+'日<br>周'+WZ[p.w],WE[p.w]+' '+p.d+' '+ME[p.m-1])}
+function ticket(iso,tone){var p=parts(iso);return '<div class="ticket '+(tone||'')+'">'+T(p.m+'月',ME[p.m-1])+'<b>'+p.d+'</b>'+T('周'+WZ[p.w],WE[p.w])+'</div>'}
+function longDate(iso){var p=parts(iso);return T(p.y+'年'+p.m+'月'+p.d+'日 星期'+WZ[p.w],WE[p.w]+' '+p.d+' '+ME[p.m-1]+' '+p.y)}
+function today(){try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Melbourne',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
+function fmt(t){t=Math.floor(t||0);return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
+
+/* data */
+var index=null,events=[],cache={},latest=null;
+function json(path){return fetch(path,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function getIssue(id){if(!cache[id])cache[id]=json('issues/'+id+'.json').catch(function(e){delete cache[id];throw e});return cache[id]}
+function fail(){$('error').hidden=false}
+
+/* audio: one element shared by every view */
+var cur=null,state='idle',broken=false,shown=null,heroIssue=null;
+function track(){return cur.audio[lang]}
+function len(){return audio.duration&&isFinite(audio.duration)?audio.duration:track().length}
+function active(i){return cur&&i&&cur.id===i.id&&state!=='idle'}
+function start(i,at){
+ if(!cur||cur.id!==i.id){cur=i;audio.src=i.audio[lang].src}else if(!audio.getAttribute('src')){audio.src=i.audio[lang].src}
+ state='playing';broken=false;
+ if(at!=null){if(audio.readyState>0){audio.currentTime=at}else{audio.addEventListener('loadedmetadata',function(){audio.currentTime=at},{once:true})}}
+ var p=audio.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='AbortError')return;state='paused';broken=true;ui()});ui()}
+function pause(){audio.pause();state='paused';ui()}
+function toggle(i){if(active(i)&&state==='playing')pause();else start(i)}
+function stop(){audio.pause();audio.removeAttribute('src');audio.load();state='idle';cur=null;broken=false;ui()}
+function playLabel(i,idle){var on=active(i);return on&&state==='playing'?I('pause')+T('暂停','Pause'):on?I('play')+T('继续','Resume'):idle}
+function ui(){
+ var t=audio.currentTime||0;
+ var h=$('hplay');if(h&&heroIssue)h.innerHTML=playLabel(heroIssue,I('headphones')+T('收听广播 ','Listen ')+fmt(heroIssue.audio[lang].length));
+ if(shown&&shown.audio){
+  var on=active(shown),total=on?len():shown.audio[lang].length;
+  $('play').innerHTML=playLabel(shown,I('play')+T('播放','Play'));
+  $('stop').disabled=!on;
+  $('status').innerHTML=on&&broken?T('音频无法播放，请刷新页面','Audio could not play. Reload the page.'):on?fmt(t)+' / '+fmt(total):I('headphones')+' '+T('街坊电台 · 广播版 ','Neighbourly Radio · ')+fmt(total);
+  $('bar').firstChild.style.width=(on?Math.min(100,t/total*100):0)+'%';
+  var chap='start';if(on)track().marks.forEach(function(m){if(t>=m[1]-0.2)chap=m[0]});
+  $('chapters').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',!!on&&b.dataset.at===chap)})}
+ $('mini').hidden=!cur;
+ if(cur){
+  $('mplay').innerHTML=I(state==='playing'?'pause':'play');
+  $('mplay').setAttribute('aria-label',state==='playing'?'暂停 Pause':'播放 Play');
+  $('mtitle').innerHTML=B(cur.title);$('mtitle').href='#issue-'+cur.id;
+  $('mtime').textContent=fmt(t)+' / '+fmt(len());
+  $('mbar').firstChild.style.width=Math.min(100,t/len()*100)+'%'}
+}
+audio.ontimeupdate=ui;audio.onended=stop;
+audio.onerror=function(){if(audio.getAttribute('src')){state='paused';broken=true;ui()}};
+audio.onpause=function(){if(state==='playing'&&!audio.ended){state='paused';ui()}};
+audio.onplay=function(){if(cur){state='playing';ui()}};
+$('play').onclick=function(){toggle(shown)};
+$('stop').onclick=stop;$('mclose').onclick=stop;
+$('mplay').onclick=function(){toggle(cur)};
+function barSeek(e,i){var r=e.currentTarget.getBoundingClientRect(),f=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));start(i,f*(active(i)?len():i.audio[lang].length))}
+$('bar').onclick=function(e){barSeek(e,shown)};
+$('mbar').onclick=function(e){barSeek(e,cur)};
+$('lang').onclick=function(){stop();lang=lang==='zh'?'en':'zh';set('lang',lang);applyLang();ui()};
+
+/* home */
+var showAll=false;
+function renderUpcoming(){
+ var t=today(),list=events.filter(function(e){return (e.end||e.date)>=t});
+ list.sort(function(a,b){var x=a.date<t?t:a.date,y=b.date<t?t:b.date;return x<y?-1:x>y?1:0});
+ $('upBlock').hidden=!list.length;
+ $('upcoming').innerHTML=(showAll?list:list.slice(0,5)).map(function(e){
+  var tone=e.cat==='meals'||e.cat==='news'?'o':'',shownDate=e.date<t?t:e.date;
+  var until=(e.date<t?' · '+T('进行中','On now'):'')+(e.end?' · '+T('至'+parts(e.end).m+'月'+parts(e.end).d+'日','until '+parts(e.end).d+' '+ME[parts(e.end).m-1]):'');
+  var icon=e.icon||{meals:'meal',events:'music',news:'news'}[e.cat]||'calendar';
+  return '<li><a class="row" href="#issue-'+e.issue+'-'+e.cat+'">'+ticket(shownDate,tone)+'<div class="grow"><h3>'+B(e)+'</h3><p class="mut small">'+B(e.where)+until+'</p></div><span class="badge '+tone+'">'+I(icon)+'</span></a></li>'}).join('');
+ $('more').hidden=list.length<=5;
+ $('more').innerHTML=showAll?T('收起','Show fewer'):T('显示全部 '+list.length+' 项','Show all '+list.length)}
+$('more').onclick=function(){showAll=!showAll;renderUpcoming()};
+function renderArchive(){
+ var q=$('search').value.trim().toLowerCase(),month='',out='';
+ index.issues.forEach(function(i){
+  if(q&&[i.title.zh,i.title.en,i.summary.zh,i.summary.en,i.date].join(' ').toLowerCase().indexOf(q)<0)return;
+  var p=parts(i.date),key=p.y+'-'+p.m;
+  if(key!==month){if(month)out+='</ul>';month=key;out+='<p class="month">'+T(p.y+'年'+p.m+'月',ME[p.m-1]+' '+p.y)+'</p><ul class="list">'}
+  out+='<li><a class="row" href="#issue-'+i.id+'">'+ticket(i.date)+'<div class="grow"><h3>'+B(i.title)+'</h3><p class="mut small">'+B(i.summary)+'</p><p class="small mut">'+T('第'+i.no+'期','Issue '+i.no)+(i.audio?' · '+I('headphones')+' '+T('可收听','With audio'):'')+'</p></div></a></li>'});
+ $('archive-list').innerHTML=month?out+'</ul>':'<p class="mut">'+T('没有找到相关内容','No matching issues')+'</p>'}
+$('search').oninput=renderArchive;
+function renderHome(){
+ var i=latest;
+ $('hero').innerHTML='<span class="tag blue">'+I('spark')+T('第'+i.no+'期','Issue '+i.no)+'</span><p class="mut small">'+longDate(i.date)+' · '+T('内容范围 ','Covers ')+B(i.covers)+'</p><h3>'+B(i.title)+'</h3><p>'+B(i.summary)+'</p><div class="actions"><a class="btn primary" href="#issue-'+i.id+'">'+T('阅读本期','Read this issue')+I('right')+'</a><button type="button" id="hplay" hidden></button></div>';
+ renderUpcoming();$('search').hidden=index.issues.length<6;renderArchive();
+ return getIssue(i.id).then(function(full){
+  var about={meals:T('时间地点一览','Times and places'),events:T('颂歌、市集、演出','Carols, markets, shows'),news:T('城里的新鲜事','What’s happening in town'),tips:T('出门前看一眼','Check before you go')};
+  $('tiles').innerHTML=full.tabs.map(function(t){var look={meals:['meal','o'],events:['music',''],news:['news',''],tips:['check','o']}[t.id]||['news',''];return '<a class="tile" href="#issue-'+i.id+'-'+t.id+'"><span class="badge '+look[1]+'">'+I(look[0])+'</span><b>'+B(t)+'</b><span class="small mut">'+(about[t.id]||T('来自最新一期','From the latest issue'))+'</span></a>'}).join('');
+  if(full.audio){heroIssue=full;var h=$('hplay');h.hidden=false;h.onclick=function(){toggle(full)}}
+  ui()})}
+
+/* issue view */
+function filter(f){
+ $('tabs').querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filter===f)});
+ $('body').querySelectorAll('section[data-cat]').forEach(function(sec){sec.hidden=!(f==='all'||sec.dataset.cat===f)})}
+function renderIssue(i){
+ shown=i;
+ $('title').innerHTML=B(i.title);
+ $('props').innerHTML=[[I('news')+T('期数','Issue'),T('第'+i.no+'期',String(i.no))],[I('calendar')+T('日期','Date'),longDate(i.date)],[I('clock')+T('内容范围','Covers'),B(i.covers)]].map(function(r){return '<div><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join('');
+ $('intro').innerHTML=B(i.intro);
+ $('player').hidden=!i.audio;
+ $('chapters').innerHTML=i.audio?i.audio.zh.marks.map(function(m){return '<button type="button" data-at="'+m[0]+'" aria-pressed="false">'+B(i.chapters[m[0]])+'</button>'}).join(''):'';
+ $('chapters').querySelectorAll('button').forEach(function(b){b.onclick=function(){var at=0;i.audio[lang].marks.forEach(function(m){if(m[0]===b.dataset.at)at=m[1]});start(i,at)}});
+ $('tabs').innerHTML=[{id:'all',zh:'全部',en:'All'}].concat(i.tabs).map(function(t){return '<button type="button" data-filter="'+t.id+'">'+B(t)+'</button>'}).join('');
+ $('tabs').querySelectorAll('button').forEach(function(b){b.onclick=function(){filter(b.dataset.filter)}});
+ $('body').innerHTML=i.html;
+ $('body').querySelectorAll('section[data-cat]').forEach(function(sec){var n={meals:['meal','o'],events:['music',''],news:['news',''],tips:['check','o']}[sec.dataset.cat],t=sec.querySelector('h2');if(n&&t){t.className='head';t.innerHTML='<span class="badge '+n[1]+'">'+I(n[0])+'</span><span>'+t.innerHTML+'</span>'}});
+ $('body').querySelectorAll('a[target]').forEach(function(a){a.rel='noopener'});
+ var k=index.issues.findIndex(function(x){return x.id===i.id}),older=index.issues[k+1],newer=index.issues[k-1];
+ $('pager').innerHTML=(older?'<a class="btn" href="#issue-'+older.id+'">'+I('left')+T('上一期','Older')+'</a>':'<span></span>')+(newer?'<a class="btn" href="#issue-'+newer.id+'">'+T('下一期','Newer')+I('right')+'</a>':'<a class="btn" href="#archive">'+T('全部期数','All issues')+'</a>');
+ $('foot').innerHTML=B(i.foot);
+ ui()}
+
+/* routing: #home #archive #about #latest #issue-001 #issue-001-meals */
+var seq=0;
+function show(view){$('home').hidden=view!=='home';$('issue').hidden=view!=='issue'}
+function route(focus){
+ if(!index)return;
+ var mine=++seq,h=location.hash.slice(1),m=h.match(/^issue-([A-Za-z0-9]+)(?:-([a-z]+))?$/);
+ if(h==='latest')m=[h,latest.id];
+ if(m&&index.issues.some(function(x){return x.id===m[1]})){
+  getIssue(m[1]).then(function(i){
+   if(mine!==seq)return;show('issue');renderIssue(i);
+   filter(i.tabs.some(function(t){return t.id===m[2]})?m[2]:'all');
+   window.scrollTo(0,0);if(focus)$('title').focus({preventScroll:true})}).catch(fail);return}
+ show('home');shown=null;ui();
+ var target=h==='archive'?$('sec-archive'):h==='about'?$('sec-about'):null;
+ if(target)target.scrollIntoView();else{window.scrollTo(0,0);if(focus)$('home').querySelector('h1').focus({preventScroll:true})}}
+window.addEventListener('hashchange',function(){route(true)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route(true)}});
+
+Promise.all([json('issues.json'),json('events.json').catch(function(){return[]})]).then(function(r){
+ index=r[0];events=r[1];
+ index.issues.sort(function(a,b){return b.no-a.no});latest=index.issues[0];
+ document.querySelectorAll('.days-zh').forEach(function(e){e.textContent=index.days.zh});
+ document.querySelectorAll('.days-en').forEach(function(e){e.textContent=index.days.en});
+ renderHome().catch(fail);route(false)}).catch(fail);
+})();
+</script>
+</body>
+</html>
