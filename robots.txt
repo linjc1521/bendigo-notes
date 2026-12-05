@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bendigojiefang.netlify.app/sitemap.xml
