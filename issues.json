@@ -1,56 +1,44 @@
 {
- "days": {
-  "zh": "周一、周三、周五",
-  "en": "Monday, Wednesday and Friday"
- },
- "issues": [
-  {
-   "id": "001",
-   "no": 1,
-   "date": "2026-12-05",
-   "title": {
-    "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
-    "en": "Christmas rolls in: free lunches, carols and a moonlit market"
-   },
-   "summary": {
-    "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
-    "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
-   },
-   "covers": {
-    "zh": "12月6日至25日",
-    "en": "6 to 25 December"
-   },
-   "audio": true,
-   "art": {
-    "src": "art/001.jpg",
-    "thumb": "art/001-thumb.jpg",
-    "width": 1200,
-    "height": 675
-   }
+  "days": {
+    "zh": "周一、周三、周五",
+    "en": "Monday, Wednesday and Friday"
   },
-  {
-   "id": "002",
-   "no": 2,
-   "date": "2026-12-07",
-   "title": {
-    "zh": "圣诞周倒数：暮光市集、舞台好戏和一份停车政策征求意见",
-    "en": "Counting down to Christmas: a twilight market, big nights on stage and a parking policy to have your say on"
-   },
-   "summary": {
-    "zh": "12月10日的 Showgrounds 暮光市集、免费太极和圣诞童话剧、一周的舞台演出、上期活动的新细节，还有停车政策征求意见和残障包容委员会招募。",
-    "en": "A free twilight market on 10 December, tai chi and a Christmas pantomime, a week of shows, new details on last issue's events, plus a parking policy consultation and a disability inclusion committee call-out."
-   },
-   "covers": {
-    "zh": "12月7日至23日",
-    "en": "7 to 23 December"
-   },
-   "audio": true,
-   "art": {
-    "src": "art/002.jpg",
-    "thumb": "art/002-thumb.jpg",
-    "width": 1200,
-    "height": 675
-   }
-  }
- ]
+  "issues": [
+    {
+      "id": "001",
+      "no": 1,
+      "date": "2026-12-05",
+      "title": {
+        "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
+        "en": "Christmas rolls in: free lunches, carols and a moonlit market"
+      },
+      "summary": {
+        "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
+        "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
+      },
+      "covers": {
+        "zh": "12月6日至25日",
+        "en": "6 to 25 December"
+      },
+      "audio": true
+    },
+    {
+      "id": "002",
+      "no": 2,
+      "date": "2026-12-07",
+      "title": {
+        "zh": "圣诞周倒数：暮光市集、舞台好戏和一份停车政策征求意见",
+        "en": "Counting down to Christmas: a twilight market, big nights on stage and a parking policy to have your say on"
+      },
+      "summary": {
+        "zh": "12月10日的 Showgrounds 暮光市集、免费太极和圣诞童话剧、一周的舞台演出、上期活动的新细节，还有停车政策征求意见和残障包容委员会招募。",
+        "en": "A free twilight market on 10 December, tai chi and a Christmas pantomime, a week of shows, new details on last issue's events, plus a parking policy consultation and a disability inclusion committee call-out."
+      },
+      "covers": {
+        "zh": "12月7日至23日",
+        "en": "7 to 23 December"
+      },
+      "audio": true
+    }
+  ]
 }
