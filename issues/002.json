@@ -44,5 +44,93 @@
  "foot": {
   "zh": "根据2026年12月7日可查到的公开信息整理，由 AI 协助摘写。本刊与市政府及任何机构无隶属关系。活动信息可能变动，出发前请以来源页面为准。",
   "en": "Compiled from public sources on 7 December 2026 and summarised with AI help. Not affiliated with any council or organisation. Details can change, so check the source before you go."
+ },
+ "audio": {
+  "zh": {
+   "src": "audio/002-zh.mp3",
+   "length": 286.7,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     30.15
+    ],
+    [
+     "carols",
+     81.2
+    ],
+    [
+     "town",
+     183.2
+    ],
+    [
+     "tips",
+     230.45
+    ],
+    [
+     "signoff",
+     258.0
+    ]
+   ]
+  },
+  "en": {
+   "src": "audio/002-en.mp3",
+   "length": 293.0,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     26.75
+    ],
+    [
+     "carols",
+     78.75
+    ],
+    [
+     "town",
+     177.85
+    ],
+    [
+     "tips",
+     230.1
+    ],
+    [
+     "signoff",
+     262.2
+    ]
+   ]
+  }
+ },
+ "chapters": {
+  "start": {
+   "zh": "开场",
+   "en": "Opening"
+  },
+  "meals": {
+   "zh": "免费聚餐",
+   "en": "Free meals"
+  },
+  "carols": {
+   "zh": "免费活动与舞台",
+   "en": "Free and on stage"
+  },
+  "town": {
+   "zh": "城里新鲜事",
+   "en": "Around town"
+  },
+  "tips": {
+   "zh": "出门提醒",
+   "en": "Before you go"
+  },
+  "signoff": {
+   "zh": "结束语",
+   "en": "Sign-off"
+  }
  }
 }
