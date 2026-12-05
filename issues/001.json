@@ -14,6 +14,12 @@
   "zh": "12月6日至25日",
   "en": "6 to 25 December"
  },
+ "art": {
+  "src": "art/001.jpg",
+  "thumb": "art/001-thumb.jpg",
+  "width": 1200,
+  "height": 675
+ },
  "intro": {
   "zh": "早上好，Bendigo 的街坊们！圣诞季进城啦！今天很热闹：免费节日聚餐、星空下的颂歌会、月光市集，还有 Elmore 的一面墙，正等着一位画家。泡杯茶，咱们开始！",
   "en": "Good morning, Bendigo! Christmas is rolling into town, and we’ve got a good one for you: free festive lunches, carols under the stars, a market by moonlight, and a blank wall in Elmore that could use an artist. Pop the kettle on. Let’s get into it."
