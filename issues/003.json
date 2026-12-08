@@ -39,5 +39,93 @@
  "foot": {
   "zh": "根据2026年12月9日可查到的公开信息整理。本刊与市政府及任何机构无隶属关系。活动信息可能变动，出发前请以来源页面为准。",
   "en": "Compiled from public sources on 9 December 2026. Not affiliated with any council or organisation. Details can change, so check the source before you go."
+ },
+ "audio": {
+  "zh": {
+   "src": "audio/003-zh.mp3",
+   "length": 348.3,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "carols",
+     32.18
+    ],
+    [
+     "meals",
+     119.03
+    ],
+    [
+     "town",
+     224.76
+    ],
+    [
+     "tips",
+     290.77
+    ],
+    [
+     "signoff",
+     318.59
+    ]
+   ]
+  },
+  "en": {
+   "src": "audio/003-en.mp3",
+   "length": 340.9,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "carols",
+     30.99
+    ],
+    [
+     "meals",
+     120.19
+    ],
+    [
+     "town",
+     222.76
+    ],
+    [
+     "tips",
+     282.15
+    ],
+    [
+     "signoff",
+     311.06
+    ]
+   ]
+  }
+ },
+ "chapters": {
+  "start": {
+   "zh": "开场",
+   "en": "Opening"
+  },
+  "carols": {
+   "zh": "本周三到周五",
+   "en": "Wednesday to Friday"
+  },
+  "meals": {
+   "zh": "周末与小朋友",
+   "en": "Weekend and little ones"
+  },
+  "town": {
+   "zh": "城里新鲜事",
+   "en": "Around town"
+  },
+  "tips": {
+   "zh": "出门提醒",
+   "en": "Before you go"
+  },
+  "signoff": {
+   "zh": "结束语",
+   "en": "Sign-off"
+  }
  }
 }
