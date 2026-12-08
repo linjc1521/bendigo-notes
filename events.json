@@ -434,5 +434,128 @@
    "en": "1pm · Gateway Park Function Centre, 26 High Street"
   },
   "issue": "002"
+ },
+ {
+  "date": "2026-12-09",
+  "end": "2026-12-12",
+  "cat": "events",
+  "icon": "gift",
+  "zh": "Bendigo Woodturners 圣诞义卖",
+  "en": "Bendigo Woodturners Christmas sales",
+  "where": {
+   "zh": "9:00–16:00 · 104 Eaglehawk Road, Long Gully",
+   "en": "9am–4pm · 104 Eaglehawk Road, Long Gully"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-11",
+  "cat": "events",
+  "icon": "music",
+  "zh": "SOS ABBA 致敬演出",
+  "en": "SOS: The Australian ABBA Tribute",
+  "where": {
+   "zh": "晚上8点 · All Seasons Resort Hotel",
+   "en": "8pm · All Seasons Resort Hotel"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-11",
+  "end": "2026-12-23",
+  "cat": "events",
+  "icon": "tree",
+  "zh": "Santa Tram 寻找圣诞老人",
+  "en": "Santa Tram",
+  "where": {
+   "zh": "多个班次，须预订 · Central Deborah Gold Mine，76 Violet Street",
+   "en": "Several departures daily, bookings essential · Central Deborah Gold Mine, 76 Violet Street"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "icon": "market",
+  "zh": "Bendigo Community 农夫市集",
+  "en": "Bendigo Community Farmers Market",
+  "where": {
+   "zh": "9:00–12:30 · 227 Breen Street, Golden Square",
+   "en": "9am–12.30pm · 227 Breen Street, Golden Square"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "icon": "music",
+  "zh": "蓝调电车",
+  "en": "Bendigo Blues Tram",
+  "where": {
+   "zh": "14:00–16:30 · Central Deborah Gold Mine 出发，$49.50",
+   "en": "2–4.30pm · from Central Deborah Gold Mine, $49.50"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "icon": "star",
+  "zh": "女篮：Bendigo Spirit 对 Geelong Venom",
+  "en": "WNBL: Bendigo Spirit v Geelong Venom",
+  "where": {
+   "zh": "下午3点 · Red Energy Arena，91 Inglis Street",
+   "en": "3pm · Red Energy Arena, 91 Inglis Street"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "icon": "bell",
+  "zh": "Brass! Choir! Christmas! 音乐会",
+  "en": "Brass! Choir! Christmas!",
+  "where": {
+   "zh": "14:30–16:30 · St Paul’s Cathedral，6 Myers Street",
+   "en": "2.30–4.30pm · St Paul’s Cathedral, 6 Myers Street"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-18",
+  "cat": "news",
+  "icon": "gift",
+  "zh": "Foodshare 反向降临历交回截止",
+  "en": "Foodshare Reverse Advent Calendar: return by today",
+  "where": {
+   "zh": "交回地点见来源页面",
+   "en": "See source page for drop-off"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-19",
+  "cat": "events",
+  "icon": "gift",
+  "zh": "Love Your Local 大奖抽签",
+  "en": "Love Your Local major prize draw",
+  "where": {
+   "zh": "下午4:30 · Hargreaves Street Mall",
+   "en": "4.30pm · Hargreaves Street Mall"
+  },
+  "issue": "003"
+ },
+ {
+  "date": "2026-12-19",
+  "end": "2026-12-20",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "Discovery 圣诞科学日",
+  "en": "Workshop of Wonders at Discovery",
+  "where": {
+   "zh": "9:00–15:00 · Discovery Centre Bendigo，$15",
+   "en": "9am–3pm · Discovery Centre Bendigo, $15"
+  },
+  "issue": "003"
  }
 ]

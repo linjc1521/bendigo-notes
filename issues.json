@@ -1,44 +1,62 @@
 {
-  "days": {
-    "zh": "周一、周三、周五",
-    "en": "Monday, Wednesday and Friday"
+ "days": {
+  "zh": "周一、周三、周五",
+  "en": "Monday, Wednesday and Friday"
+ },
+ "issues": [
+  {
+   "id": "001",
+   "no": 1,
+   "date": "2026-12-05",
+   "title": {
+    "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
+    "en": "Christmas rolls in: free lunches, carols and a moonlit market"
+   },
+   "summary": {
+    "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
+    "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
+   },
+   "covers": {
+    "zh": "12月6日至25日",
+    "en": "6 to 25 December"
+   },
+   "audio": true
   },
-  "issues": [
-    {
-      "id": "001",
-      "no": 1,
-      "date": "2026-12-05",
-      "title": {
-        "zh": "圣诞季进城啦：免费聚餐、颂歌与月光市集",
-        "en": "Christmas rolls in: free lunches, carols and a moonlit market"
-      },
-      "summary": {
-        "zh": "整个12月的免费节日聚餐、多场颂歌会、月光市集、两台演出，还有 Elmore 壁画征集。",
-        "en": "Free festive meals all December, carols across town, the Moonlight Market, two stage shows and a mural call-out in Elmore."
-      },
-      "covers": {
-        "zh": "12月6日至25日",
-        "en": "6 to 25 December"
-      },
-      "audio": true
-    },
-    {
-      "id": "002",
-      "no": 2,
-      "date": "2026-12-07",
-      "title": {
-        "zh": "圣诞周倒数：暮光市集、舞台好戏和一份停车政策征求意见",
-        "en": "Counting down to Christmas: a twilight market, big nights on stage and a parking policy to have your say on"
-      },
-      "summary": {
-        "zh": "12月10日的 Showgrounds 暮光市集、免费太极和圣诞童话剧、一周的舞台演出、上期活动的新细节，还有停车政策征求意见和残障包容委员会招募。",
-        "en": "A free twilight market on 10 December, tai chi and a Christmas pantomime, a week of shows, new details on last issue's events, plus a parking policy consultation and a disability inclusion committee call-out."
-      },
-      "covers": {
-        "zh": "12月7日至23日",
-        "en": "7 to 23 December"
-      },
-      "audio": true
-    }
-  ]
+  {
+   "id": "002",
+   "no": 2,
+   "date": "2026-12-07",
+   "title": {
+    "zh": "圣诞周倒数：暮光市集、舞台好戏和一份停车政策征求意见",
+    "en": "Counting down to Christmas: a twilight market, big nights on stage and a parking policy to have your say on"
+   },
+   "summary": {
+    "zh": "12月10日的 Showgrounds 暮光市集、免费太极和圣诞童话剧、一周的舞台演出、上期活动的新细节，还有停车政策征求意见和残障包容委员会招募。",
+    "en": "A free twilight market on 10 December, tai chi and a Christmas pantomime, a week of shows, new details on last issue's events, plus a parking policy consultation and a disability inclusion committee call-out."
+   },
+   "covers": {
+    "zh": "12月7日至23日",
+    "en": "7 to 23 December"
+   },
+   "audio": true
+  },
+  {
+   "id": "003",
+   "no": 3,
+   "date": "2026-12-09",
+   "title": {
+    "zh": "圣诞前两周：Santa Tram 开动、周末音乐会和一份送暖清单",
+    "en": "Two weeks to Christmas: the Santa Tram rolls out, weekend music and ways to give"
+   },
+   "summary": {
+    "zh": "本周四、五别错过的提醒，12月12至13日周末的农夫市集、蓝调电车、女篮和铜管合唱音乐会，12月11日起的 Santa Tram 和 Discovery 圣诞科学活动，还有 North Bendigo 焕新的保留地和几项圣诞捐赠活动。",
+    "en": "Quick reminders for Thursday and Friday, a 12–13 December weekend of farmers market, blues tram, WNBL and a brass-and-choir concert, the Santa Tram from 11 December and a Christmas science day at Discovery, plus a refreshed North Bendigo reserve and a few Christmas giving drives."
+   },
+   "covers": {
+    "zh": "12月9日至23日",
+    "en": "9 to 23 December"
+   },
+   "audio": false
+  }
+ ]
 }
