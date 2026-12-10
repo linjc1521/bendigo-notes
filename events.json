@@ -557,5 +557,90 @@
    "en": "9am–3pm · Discovery Centre Bendigo, $15"
   },
   "issue": "003"
+ },
+ {
+  "date": "2026-12-11",
+  "end": "2026-12-13",
+  "cat": "events",
+  "icon": "brush",
+  "zh": "CHARGE! Agincourt 免费影像展最后三天",
+  "en": "CHARGE! Agincourt: last days",
+  "where": {
+   "zh": "10:00–16:00 · Bendigo Town Hall，免费",
+   "en": "10am–4pm · Bendigo Town Hall, free"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-12",
+  "cat": "events",
+  "icon": "star",
+  "zh": "音乐剧 Bruce Awards 颁奖夜",
+  "en": "Bruce Awards (Music Theatre Guild of Victoria)",
+  "where": {
+   "zh": "晚上7点 · Ulumbarra Theatre，$65",
+   "en": "7pm · Ulumbarra Theatre, $65"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-13",
+  "cat": "events",
+  "icon": "market",
+  "zh": "Bendigo Showgrounds Market",
+  "en": "Bendigo Showgrounds Market",
+  "where": {
+   "zh": "8:30–14:00 · 42 Holmes Road，免费",
+   "en": "8.30am–2pm · 42 Holmes Road, free"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-16",
+  "cat": "news",
+  "icon": "pin",
+  "zh": "行道树管理政策征求意见截止",
+  "en": "Urban tree policy feedback closes",
+  "where": {
+   "zh": "网上填写，见来源页面",
+   "en": "Online, see source page"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "icon": "market",
+  "zh": "Bendigo Showgrounds Market",
+  "en": "Bendigo Showgrounds Market",
+  "where": {
+   "zh": "8:30–14:00 · 42 Holmes Road，免费",
+   "en": "8.30am–2pm · 42 Holmes Road, free"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-20",
+  "cat": "events",
+  "icon": "music",
+  "zh": "Swanfold 青少年公益音乐会",
+  "en": "Swanfold charity gig",
+  "where": {
+   "zh": "17:00–21:30 · Bunja Thai，32 Pall Mall",
+   "en": "5–9.30pm · Bunja Thai, 32 Pall Mall"
+  },
+  "issue": "004"
+ },
+ {
+  "date": "2026-12-24",
+  "cat": "events",
+  "icon": "meal",
+  "zh": "Let’s Chat Park 平安夜免费午餐",
+  "en": "Let’s Chat Park Christmas lunch",
+  "where": {
+   "zh": "中午12点 · 126 Mitchell Street, Quarry Hill",
+   "en": "Noon · 126 Mitchell Street, Quarry Hill"
+  },
+  "issue": "004"
  }
 ]

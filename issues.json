@@ -57,6 +57,24 @@
     "en": "9 to 23 December"
    },
    "audio": true
+  },
+  {
+   "id": "004",
+   "no": 4,
+   "date": "2026-12-11",
+   "title": {
+    "zh": "圣诞前最后两个周末：社区颂歌、公益音乐会和平安夜午餐",
+    "en": "The last two weekends before Christmas: community carols, a charity gig and a Christmas Eve lunch"
+   },
+   "summary": {
+    "zh": "本周末的 Moonlight Market、音乐剧颁奖夜和三场小镇颂歌，Town Hall 免费影像展最后三天；12月20日的青少年公益音乐会和24日的免费平安夜午餐；三个适合躲太阳的展览；还有 Love Your Local 最后几站、行道树政策征求意见和 Sensory Santa Tram 已满的更新。",
+    "en": "This weekend's Moonlight Market, a musical theatre awards night and three township carols, the last three days of a free screen work at the Town Hall; a youth-led charity gig on 20 December and a free Christmas Eve lunch; three exhibitions for a hot afternoon; plus the last Love Your Local stops, a tree policy to have your say on and news that the Sensory Santa Tram is sold out."
+   },
+   "covers": {
+    "zh": "12月11日至25日",
+    "en": "11 to 25 December"
+   },
+   "audio": false
   }
  ]
 }
