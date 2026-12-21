@@ -642,5 +642,214 @@
    "en": "Noon · 126 Mitchell Street, Quarry Hill"
   },
   "issue": "004"
+ },
+ {
+  "date": "2026-12-21",
+  "cat": "meals",
+  "icon": "meal",
+  "zh": "Let’s Chat Park 圣诞晚餐",
+  "en": "Let’s Chat Park Christmas dinner",
+  "where": {
+   "zh": "17:30 · 126 Mitchell Street, Quarry Hill",
+   "en": "5.30pm · 126 Mitchell Street, Quarry Hill"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-21",
+  "end": "2026-12-23",
+  "cat": "events",
+  "icon": "music",
+  "zh": "Hargreaves Street Mall 圣诞免费活动",
+  "en": "Free festive fun in Hargreaves Street Mall",
+  "where": {
+   "zh": "各天时间见来源页面",
+   "en": "Times vary, see source page"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-21",
+  "end": "2026-12-22",
+  "cat": "events",
+  "icon": "star",
+  "zh": "Cobb and Co 圣诞马车（最后两晚）",
+  "en": "Cobb and Co Christmas carriage rides (last two nights)",
+  "where": {
+   "zh": "18:00起 · Sidney Myer Place，每人 $20",
+   "en": "From 6pm · Sidney Myer Place, $20 per person"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-21",
+  "end": "2026-12-31",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "Bendigo 圣诞灯饰夜游",
+  "en": "Bendigo Christmas lights displays",
+  "where": {
+   "zh": "Maiden Gully、Eaglehawk、Golden Square 等多处，各户亮灯日期不同",
+   "en": "Maiden Gully, Eaglehawk, Golden Square and more; end dates vary"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-22",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "St Paul’s Cathedral 移动食品站",
+  "en": "Mobile Pop-Up Pantry at St Paul’s Cathedral",
+  "where": {
+   "zh": "13:00 · 6 Myers Street, Bendigo",
+   "en": "1pm · 6 Myers Street, Bendigo"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-23",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 快闪食品站（日期请先确认）",
+  "en": "Foodshare pop-up pantry (confirm dates first)",
+  "where": {
+   "zh": "Gateway Park Function Centre，Kangaroo Flat",
+   "en": "Gateway Park Function Centre, Kangaroo Flat"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-24",
+  "cat": "news",
+  "icon": "calendar",
+  "zh": "Bendigo Library 提前关门，之后闭馆到1月1日",
+  "en": "Bendigo Library closes early, then shut until 1 January",
+  "where": {
+   "zh": "当天9:30–15:00，1月2日重开",
+   "en": "9.30am–3pm on the day, reopens 2 January"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-24",
+  "cat": "news",
+  "icon": "star",
+  "zh": "金龙博物馆平安夜开到下午1点",
+  "en": "Golden Dragon Museum open until 1pm",
+  "where": {
+   "zh": "9:30–13:00 · 1-11 Bridge Street，圣诞节关门",
+   "en": "9.30am–1pm · 1-11 Bridge Street, closed Christmas Day"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-24",
+  "cat": "news",
+  "icon": "bell",
+  "zh": "回收站和 Eaglehawk Landfill 下午1点关门",
+  "en": "Recycling centres and Eaglehawk Landfill close at 1pm",
+  "where": {
+   "zh": "圣诞节不开，其余日子照常",
+   "en": "Closed Christmas Day, otherwise normal hours"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-25",
+  "cat": "meals",
+  "icon": "meal",
+  "zh": "圣诞节三场免费聚餐",
+  "en": "Three free Christmas Day meals",
+  "where": {
+   "zh": "Salvos 11:30、Huntly 12:00、Heathcote 13:00",
+   "en": "Salvos 11.30am, Huntly noon, Heathcote 1pm"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-25",
+  "cat": "news",
+  "icon": "bell",
+  "zh": "圣诞节：不收垃圾，泳池全部关门",
+  "en": "Christmas Day: no bin collection, all pools closed",
+  "where": {
+   "zh": "该收的垃圾桶26日早6点前推出",
+   "en": "Put those bins out by 6am on the 26th"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-26",
+  "end": "2026-12-27",
+  "cat": "news",
+  "icon": "pin",
+  "zh": "市中心多层停车场免费停车",
+  "en": "Free parking in city multi-storey car parks",
+  "where": {
+   "zh": "Hargreaves Street 和 Edward Street",
+   "en": "Hargreaves Street and Edward Street"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-31",
+  "cat": "events",
+  "icon": "star",
+  "zh": "Golden Square Pool 跨年夜",
+  "en": "New Year's Eve at Golden Square Pool",
+  "where": {
+   "zh": "17:00–20:30 · 14A Maple Street，平时票价",
+   "en": "5pm–8.30pm · 14A Maple Street, normal entry"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-31",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "跨年烟花（约21:15和午夜）",
+  "en": "New Year's Eve fireworks (about 9.15pm and midnight)",
+  "where": {
+   "zh": "Municipal Baths 发射，QEO 等处观看；遇全面禁火日取消",
+   "en": "Launched from the Municipal Baths, watch from QEO and nearby; off if Total Fire Ban"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2026-12-12",
+  "end": "2027-05-04",
+  "cat": "events",
+  "icon": "brush",
+  "zh": "Living Arts Space 免费展览 Golden",
+  "en": "Golden, free exhibition at Living Arts Space",
+  "where": {
+   "zh": "Bendigo Visitor Centre，25、26日不开",
+   "en": "Bendigo Visitor Centre, closed 25–26 Dec"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2027-01-15",
+  "cat": "news",
+  "icon": "star",
+  "zh": "复活节游行参与团体报名截止",
+  "en": "Easter parade entries close",
+  "where": {
+   "zh": "网上报名，见来源页面",
+   "en": "Online, see source page"
+  },
+  "issue": "005"
+ },
+ {
+  "date": "2027-03-31",
+  "cat": "news",
+  "icon": "pin",
+  "zh": "社区活动问卷截止",
+  "en": "Community events survey closes",
+  "where": {
+   "zh": "网上填写，见来源页面",
+   "en": "Online, see source page"
+  },
+  "issue": "005"
  }
 ]

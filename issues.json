@@ -75,6 +75,24 @@
     "en": "11 to 25 December"
    },
    "audio": false
+  },
+  {
+   "id": "005",
+   "no": 5,
+   "date": "2026-12-21",
+   "title": {
+    "zh": "圣诞倒数4天：圣诞灯饰地图、免费聚餐、跨年烟花和假期安排",
+    "en": "Four days to Christmas: Christmas lights, free meals, New Year's Eve fireworks and holiday hours"
+   },
+   "summary": {
+    "zh": "今晚 Let's Chat Park 圣诞晚餐、明天 St Paul's 移动食品站、圣诞节三场免费聚餐和 Foodshare 快闪食品站；圣诞前最后三天 Mall 免费活动、圣诞马车最后两晚和 Bendigo 圣诞灯饰夜游路线；跨年烟花和 Golden Square Pool 跨年夜；市政府、图书馆、泳池和金龙博物馆的假期安排与湖区蓝藻提醒；还有后院泳池围栏提醒、市政府年度环境报告、Woodhouse 获奖和 Bendigo 楼市数据。",
+    "en": "Let's Chat Park's Christmas dinner tonight, a Mobile Pop-Up Pantry at St Paul's tomorrow, three free Christmas Day meals and Foodshare pop-up pantries; the last three days of free Mall events, the final two nights of Christmas carriage rides and a Bendigo Christmas lights round-up; New Year's Eve fireworks and Golden Square Pool's family night; holiday hours for council, libraries, pools and the Golden Dragon Museum plus lake blue-green algae warnings; and backyard pool barrier rules, the City's Annual Environment Report, Golden Plate wins for Woodhouse and a Bendigo property snapshot."
+   },
+   "covers": {
+    "zh": "12月21日至1月4日",
+    "en": "21 December to 4 January"
+   },
+   "audio": false
   }
  ]
 }
