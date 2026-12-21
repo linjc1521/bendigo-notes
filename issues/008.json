@@ -44,5 +44,93 @@
  "foot": {
   "zh": "根据2026年12月21日可查到的公开信息整理。本刊与市政府及任何机构无隶属关系。活动信息可能变动，出发前请以来源页面为准。",
   "en": "Compiled from public sources on 21 December 2026. Not affiliated with any council or organisation. Details can change, so check the source before you go."
+ },
+ "audio": {
+  "zh": {
+   "src": "audio/008-zh.mp3",
+   "length": 324.3,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     28.71
+    ],
+    [
+     "carols",
+     98.41
+    ],
+    [
+     "town",
+     167.82
+    ],
+    [
+     "tips",
+     241.82
+    ],
+    [
+     "signoff",
+     292.51
+    ]
+   ]
+  },
+  "en": {
+   "src": "audio/008-en.mp3",
+   "length": 367.3,
+   "marks": [
+    [
+     "start",
+     0
+    ],
+    [
+     "meals",
+     31.14
+    ],
+    [
+     "carols",
+     109.62
+    ],
+    [
+     "town",
+     190.36
+    ],
+    [
+     "tips",
+     276.81
+    ],
+    [
+     "signoff",
+     330.41
+    ]
+   ]
+  }
+ },
+ "chapters": {
+  "start": {
+   "zh": "开场",
+   "en": "Opening"
+  },
+  "meals": {
+   "zh": "免费聚餐与食物援助",
+   "en": "Free meals and food relief"
+  },
+  "carols": {
+   "zh": "圣诞前城里的热闹",
+   "en": "Festive fun around town"
+  },
+  "town": {
+   "zh": "假期安排与城里消息",
+   "en": "Holiday arrangements and town news"
+  },
+  "tips": {
+   "zh": "出门提醒",
+   "en": "Before you go"
+  },
+  "signoff": {
+   "zh": "结束语",
+   "en": "Sign-off"
+  }
  }
 }
