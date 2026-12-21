@@ -79,6 +79,60 @@
   {
    "id": "005",
    "no": 5,
+   "date": "2026-12-14",
+   "title": {
+    "zh": "圣诞倒数11天：免费午餐、Mall 里的节日活动和假期开放时间",
+    "en": "Eleven days to Christmas: free lunches, festive fun in the Mall and holiday opening hours"
+   },
+   "summary": {
+    "zh": "周一、周二三场免费社区圣诞午餐；Hargreaves Street Mall 16至23日的免费活动和本周的高尔夫赛事；Golden 免费新展、金龙博物馆的展览和一月暑期活动；图书馆、垃圾收集、泳池和金龙博物馆的圣诞安排；还有免费的 Ambassador Pass、行道树政策周三截止、社区活动问卷、志愿者招募，以及一位 Bendigo 车手参加 Austral Wheelrace。",
+    "en": "Three free community Christmas lunches on Monday and Tuesday; free fun in Hargreaves Street Mall from 16 to 23 December and a big week of golf; the free Golden exhibition, the Golden Dragon Museum's shows and January program; Christmas hours for libraries, bins, the pool and the museum; plus the free Ambassador Pass, the tree policy closing on Wednesday, a community events survey, a volunteer call-out and a Bendigo cyclist at the Austral Wheelrace."
+   },
+   "covers": {
+    "zh": "12月14日至28日",
+    "en": "14 to 28 December"
+   },
+   "audio": false
+  },
+  {
+   "id": "006",
+   "no": 6,
+   "date": "2026-12-16",
+   "title": {
+    "zh": "圣诞倒数9天：聚餐时间有变、Mall 免费活动和全城假期安排",
+    "en": "Nine days to Christmas: festive meal changes, free fun in the Mall and holiday arrangements"
+   },
+   "summary": {
+    "zh": "两场免费聚餐改了时间，圣诞节当天新加一场 Salvos 午餐；Hargreaves Street Mall 16至23日的免费活动、三场高尔夫配对赛和 Love Your Local 最后三站；天热时的室内展览；市政府、图书馆、泳池和金龙博物馆的假期安排；还有行道树政策今天截止、Elmore 壁画周五截止、新的奖学金和 Clean Up Australia Day 登记、楼市小结等城里消息。",
+    "en": "Two free festive meals have changed and a Salvos lunch has been added for Christmas Day; free fun in Hargreaves Street Mall from 16 to 23 December, three pro-am golf days and Love Your Local's last stops; cool indoor exhibitions; holiday arrangements from the City, libraries, the pool and the Golden Dragon Museum; plus the tree policy closing today, the Elmore mural closing Friday, new scholarships, Clean Up Australia Day sign-ups and a property snapshot."
+   },
+   "covers": {
+    "zh": "12月16日至30日",
+    "en": "16 to 30 December"
+   },
+   "audio": false
+  },
+  {
+   "id": "007",
+   "no": 7,
+   "date": "2026-12-18",
+   "title": {
+    "zh": "圣诞倒数7天：周末颂歌、跨年烟花和假期开放时间",
+    "en": "Seven days to Christmas: weekend carols, New Year's Eve fireworks and holiday hours"
+   },
+   "summary": {
+    "zh": "今晚 Marong 圣诞晚餐，圣诞节当天三场免费聚餐，Foodshare 快闪食品站日期有出入；这个周末 Love Your Local 抽大奖、《麦克白》最后一场和周日的烛光颂歌会，马车夜游20至22日；跨年烟花和 Golden Square Pool 跨年夜；市政府、图书馆（Heathcote 有变）、泳池和金龙博物馆的假期安排，湖区蓝藻提醒；还有 Elmore 壁画今天截止、复活节游行招募、申遗新进展和 Huntly 新幼儿中心。",
+    "en": "Marong's Christmas dinner tonight, three free meals on Christmas Day and differing dates for Foodshare's pop-up pantries; this weekend's Love Your Local draw, the last Macbeth and Sunday's Carols by Candlelight, plus carriage rides from 20 to 22 December; New Year's Eve fireworks and a pool party at Golden Square; holiday arrangements from the City, libraries (a Heathcote change), the pool and the Golden Dragon Museum, and a blue-green algae heads-up; plus the Elmore mural closing today, Easter parade sign-ups, a World Heritage bid update and a new Huntly early learning centre."
+   },
+   "covers": {
+    "zh": "12月18日至1月1日",
+    "en": "18 December to 1 January"
+   },
+   "audio": false
+  },
+  {
+   "id": "008",
+   "no": 8,
    "date": "2026-12-21",
    "title": {
     "zh": "圣诞倒数4天：圣诞灯饰地图、免费聚餐、跨年烟花和假期安排",
