@@ -1429,5 +1429,137 @@
    "en": "Online, see source page"
   },
   "issue": "008"
+ },
+ {
+  "date": "2026-12-23",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 免费快闪食品站（Kangaroo Flat）",
+  "en": "Foodshare pop-up pantry (Kangaroo Flat)",
+  "where": {
+   "zh": "13:00起 · Gateway Park Function Centre, 26 High Street",
+   "en": "From 1pm · Gateway Park Function Centre, 26 High Street"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-23",
+  "cat": "events",
+  "icon": "music",
+  "zh": "Hargreaves Street Mall 圣诞免费活动最后一天",
+  "en": "Last day of free festive fun in Hargreaves Street Mall",
+  "where": {
+   "zh": "画脸 11:00–13:00 · SMAC 演出 10:30–13:00",
+   "en": "Face painting 11am–1pm · SMAC show 10.30am–1pm"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-24",
+  "cat": "events",
+  "icon": "bell",
+  "zh": "圣诞前夜教堂礼拜",
+  "en": "Christmas Eve church services",
+  "where": {
+   "zh": "下午5点起，各教堂时间不同",
+   "en": "From 5pm; times vary by church"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-25",
+  "cat": "meals",
+  "icon": "meal",
+  "zh": "圣诞节免费聚餐：Salvos、Huntly、Heathcote",
+  "en": "Free Christmas Day meals: Salvos, Huntly, Heathcote",
+  "where": {
+   "zh": "11:30 · Salvos, 65-71 Mundy Street；12:00 · Huntly；13:00 · Heathcote",
+   "en": "11.30am · Salvos, 65-71 Mundy Street; noon · Huntly; 1pm · Heathcote"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-25",
+  "cat": "events",
+  "icon": "bell",
+  "zh": "圣诞节教堂礼拜",
+  "en": "Christmas Day church services",
+  "where": {
+   "zh": "上午9点或9:30，各教堂时间不同",
+   "en": "9am or 9.30am; times vary by church"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-29",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 免费快闪食品站（California Gully）",
+  "en": "Foodshare pop-up pantry (California Gully)",
+  "where": {
+   "zh": "13:00起 · California Gully Mechanics Institute Hall, 8-12 School Street",
+   "en": "From 1pm · California Gully Mechanics Institute Hall, 8-12 School Street"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-30",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 免费快闪食品站（St Paul’s Cathedral）",
+  "en": "Foodshare pop-up pantry (St Paul’s Cathedral)",
+  "where": {
+   "zh": "13:00起 · 6 Myers Street, Bendigo",
+   "en": "From 1pm · 6 Myers Street, Bendigo"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2026-12-31",
+  "cat": "events",
+  "icon": "spark",
+  "zh": "跨年烟花（晚上9:15和午夜）",
+  "en": "New Year's Eve fireworks (9.15pm and midnight)",
+  "where": {
+   "zh": "Municipal Baths 附近施放，QEO 等处观看；可看直播",
+   "en": "Launched near the Municipal Baths; watch from the QEO and nearby, or on the live stream"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2027-01-05",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 免费快闪食品站（Kangaroo Flat）",
+  "en": "Foodshare pop-up pantry (Kangaroo Flat)",
+  "where": {
+   "zh": "13:00起 · Gateway Park Function Centre, 26 High Street",
+   "en": "From 1pm · Gateway Park Function Centre, 26 High Street"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2027-01-05",
+  "cat": "events",
+  "icon": "brush",
+  "zh": "图书馆假期活动：Scribble Splat Draw、AI for Beginners、Minecraft",
+  "en": "Library holiday activities: Scribble Splat Draw, AI for Beginners, Minecraft",
+  "where": {
+   "zh": "Bendigo Library 和 Eaglehawk Library，免费",
+   "en": "Bendigo Library and Eaglehawk Library, free"
+  },
+  "issue": "009"
+ },
+ {
+  "date": "2027-01-06",
+  "cat": "meals",
+  "icon": "gift",
+  "zh": "Foodshare 免费快闪食品站（California Gully）",
+  "en": "Foodshare pop-up pantry (California Gully)",
+  "where": {
+   "zh": "13:00起 · California Gully Mechanics Institute Hall, 8-12 School Street",
+   "en": "From 1pm · California Gully Mechanics Institute Hall, 8-12 School Street"
+  },
+  "issue": "009"
  }
 ]

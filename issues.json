@@ -92,7 +92,7 @@
     "zh": "12月14日至28日",
     "en": "14 to 28 December"
    },
-   "audio": false
+   "audio": true
   },
   {
    "id": "006",
@@ -110,7 +110,7 @@
     "zh": "12月16日至30日",
     "en": "16 to 30 December"
    },
-   "audio": false
+   "audio": true
   },
   {
    "id": "007",
@@ -128,7 +128,7 @@
     "zh": "12月18日至1月1日",
     "en": "18 December to 1 January"
    },
-   "audio": false
+   "audio": true
   },
   {
    "id": "008",
@@ -147,6 +147,24 @@
     "en": "21 December to 4 January"
    },
    "audio": true
+  },
+  {
+   "id": "009",
+   "no": 9,
+   "date": "2026-12-23",
+   "title": {
+    "zh": "圣诞倒数2天：Foodshare 日期确认、圣诞礼拜时间和跨年烟花补充",
+    "en": "Two days to Christmas: Foodshare dates confirmed, Christmas church services and more on the New Year's Eve fireworks"
+   },
+   "summary": {
+    "zh": "Foodshare 官网确认今天（23日）起的五场免费快闪食品站；圣诞节免费聚餐提醒和今天 Mall 免费活动最后一天；圣诞前夜和圣诞节的教堂礼拜时间；跨年烟花12月22日的补充说明；马车夜游因高温取消的后续；1月5日图书馆假期活动；还有果树网更换计划、一位法国朝圣者走到 Great Stupa，以及 Strathfieldsaye 快餐店规划案的结果。",
+    "en": "Foodshare's own site confirms five free pop-up pantries from today (the 23rd); a reminder of the free Christmas Day meals and the last day of free Mall fun today; church service times for Christmas Eve and Christmas Day; the City's 22 December update on the New Year's Eve fireworks; the hot-weather cancellation of the carriage rides; library holiday activities on 5 January; plus a fruit-tree net swap, a French pilgrim's walk to the Great Stupa, and the outcome of a Strathfieldsaye fast-food planning case."
+   },
+   "covers": {
+    "zh": "12月23日至1月6日",
+    "en": "23 December to 6 January"
+   },
+   "audio": false
   }
  ]
 }
